@@ -20,9 +20,16 @@ Course '''Multi-Agent Systems & Social Robotics''' presents some of the above te
 
 The main goals of this project are:
 
-#  Presentation of latest development and technologies in the areas of Multi-Agent Systems (MAS), Internet of Things (IoT) and Social Robotics;
-#  Practical demonstration of interactive control and remote supervision of small robots, providing first-hand experience in discussed technologies;
-#  To facilitate stydy of available hardware and software platforms for implementation of small do-it-yourself (social) robots. 
+# Presentation of latest development and technologies in the areas of ''Multi-Agent Systems (MAS)'', ''Internet of Things (IoT)'' and ''Social Robotics'':
+## Three major robotics paradigms - ''deliberative'', ''behavioral'' and ''hybrid''
+## Representative robotic architectures - ''STRIPS'', ''Subsumption architecture'', ''AIMA agents'', ''INTERRAP''
+## Actor model for building resilient, concurrent, high-performance, extensible and distributed applications - ''Akka™'' framework
+## ''Belief–Desire–Intention (BDI)'' model of practical human-like reasoning - an event driven executable model of reactive and proactive behavior and Agent Communication Languages (ACLs)
+## Knowledge representation formats and W3C open standards - rules, frames, semantic nets, ''Resource Description Framework (RDF)'', ''Web Ontology Language (OWL)''
+## ''Internet of Things (IoT)'', ''Service Oriented Architecture (SOA)'' & ''Event-driven architecture (EDA)''
+# Practical demonstration of interactive control and remote supervision of small robots, providing first-hand experience in discussed technologies;
+# To facilitate stydy of available hardware and software platforms for implementation of small do-it-yourself (social) robots. 
+
 
 [[http://iproduct.org/wp-content/uploads/2015/03/IMG_0276.jpg]]
 ''Fig.1: LeJaRo - the ultimate Lego® Java™<sup>*</sup> Robot''
