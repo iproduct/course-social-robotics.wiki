@@ -50,4 +50,4 @@ Project web '''robot control application''' will be implemented using following 
 === Resources ===
 # Byrne, P., Robot at Hertfordshire University aids autistic children (2011), BBC - [http://www.bbc.co.uk/news/uk-england-beds-bucks-herts-16261057]
 # IPT Social Robotics & Internet of Things (IoT) page - [http://iproduct.org/en/social-robotics-iot/]
-# Официален уеб сайт на Blockly – [https://developers.google.com/blockly/]
+# Blockly JS library official website – [https://developers.google.com/blockly/]
