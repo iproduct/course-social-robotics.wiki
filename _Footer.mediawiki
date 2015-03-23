@@ -1,4 +1,4 @@
 [[http://iproduct.org/wp-content/uploads/2015/03/88x31.png]] <code>Licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA 4.0) License.</code>
-<codde>Copyright<code> &copy; <code>2015, IPT - Intellectual Products & Technologies.</code>
+<code>Copyright 2015, IPT - Intellectual Products & Technologies.</code>
 
 <code>∗ Oracle® and Java™ are trademarks or registered trademarks of Oracle and/or its affiliates. LEGO® is a registered trademark of LEGO® Group. Programs of IPT are not affiliated, sponsored or endorsed by LEGO® Education or LEGO® Group. Raspberry Pi™ is a trademark of Raspberry Pi Foundation. Other names may be trademarks of their respective owners.</code>
