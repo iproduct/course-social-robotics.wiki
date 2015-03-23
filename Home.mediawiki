@@ -25,7 +25,7 @@ The main goals of this project are:
 #  To facilitate stydy of available hardware and software platforms for implementation of small do-it-yourself (social) robots. 
 
 [[http://iproduct.org/wp-content/uploads/2015/03/IMG_0276.jpg]]
-''Fig.1: LeJaRo - the IPT Lego® Java™<sup>*</sup> robot''
+''Fig.1: LeJaRo - the ultimate Lego® Java™<sup>*</sup> Robot''
 
 === Used Technologies ===
 Two main robotics hardware platforms will be used during the project:
