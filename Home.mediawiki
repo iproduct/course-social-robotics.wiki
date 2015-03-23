@@ -25,14 +25,16 @@ The main goals of this project are:
 #  To facilitate stydy of available hardware and software platforms for implementation of small do-it-yourself (social) robots. 
 
 [[http://iproduct.org/wp-content/uploads/2015/03/IMG_0276.jpg]]
-''Fig.1: LeJaRo - the IPT Lego java robot''
+''Fig.1: LeJaRo - the IPT Lego® Java™ robot<sup>*</sup>''
 
 === Used Technologies ===
 
 Project will be implemented using following web and multimedia technologies: HTML 5, CSS 3 & HTML 5 JavaScript APIs – Canvas, Drag-and-Drop, Audio, Video, Geolocation, Local & Session Storage, Web Sosket, REST & AJAX, jQuery, Bootstrap/jQuery Mobile, Angular JS, JAX-RS Java REST API/ Node.js REST services. 
 
 
-=== Internet Resources ===
+=== Resources ===
 # Byrne, P., Robot at Hertfordshire University aids autistic children (2011), BBC - [http://www.bbc.co.uk/news/uk-england-beds-bucks-herts-16261057]
 # Официален уеб сайт на Blockly – [https://developers.google.com/blockly/]
 
+--
+*Oracle® and Java™ are trademarks or registered trademarks of Oracle and/or its affiliates. LEGO® is a registered trademark of LEGO® Group. Programs of IPT are not affiliated, sponsored or endorsed by LEGO® Education or LEGO® Group. Raspberry Pi™ is a trademark of Raspberry Pi Foundation. Other names may be trademarks of their respective owners. 
