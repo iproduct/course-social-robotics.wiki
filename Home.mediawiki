@@ -43,6 +43,3 @@ Project web '''robot control application''' will be implemented using following 
 # Byrne, P., Robot at Hertfordshire University aids autistic children (2011), BBC - [http://www.bbc.co.uk/news/uk-england-beds-bucks-herts-16261057]
 # IPT Social Robotics & Internet of Things (IoT) page - [http://iproduct.org/en/social-robotics-iot/]
 # Официален уеб сайт на Blockly – [https://developers.google.com/blockly/]
-
-<hr>
-&lowast;<code>Oracle® and Java™ are trademarks or registered trademarks of Oracle and/or its affiliates. LEGO® is a registered trademark of LEGO® Group. Programs of IPT are not affiliated, sponsored or endorsed by LEGO® Education or LEGO® Group. Raspberry Pi™ is a trademark of Raspberry Pi Foundation. Other names may be trademarks of their respective owners.</code>
