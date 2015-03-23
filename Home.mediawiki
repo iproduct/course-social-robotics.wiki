@@ -14,6 +14,6 @@ Course '''Multi-Agent Systems & Social Robotics''' presents some of the above te
 
 
 === Internet Resources ===
-# Byrne, P., Robot at Hertfordshire University aids autistic children (2011), BBC - http://www.bbc.co.uk/news/uk-england-beds-bucks-herts-16261057
-# Официален уеб сайт на Blockly – https://developers.google.com/blockly/
+# Byrne, P., Robot at Hertfordshire University aids autistic children (2011), BBC - [http://www.bbc.co.uk/news/uk-england-beds-bucks-herts-16261057]
+# Официален уеб сайт на Blockly – [https://developers.google.com/blockly/]
 
