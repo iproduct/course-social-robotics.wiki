@@ -1,6 +1,6 @@
 == Multi-Agent Systems & Social Robotics ==
 
-[[File:http://iproduct.org/wp-content/uploads/2015/03/IMG_0330-300x225.jpg|right]]
+[[http://iproduct.org/wp-content/uploads/2015/03/IMG_0330-300x225.jpg]]
 
 '''Internet of Things (IoT)''' and '''Social Robotics''' are regarded by many as the next major technological challenge – a wave of change comparable in effect to emergence of Internet itself.
 
@@ -15,6 +15,16 @@ Course '''Multi-Agent Systems & Social Robotics''' presents some of the above te
 ''Social robots'' are interacting and communicating with people and/or other physical agents by following ''social rules'' and ''behaviors'' in accordance with the ''social role'' played by the robot. The social robots should be physically embodied in order to be able to participate in social interactions. 
 
 [http://www.bbc.co.uk/news/uk-england-beds-bucks-herts-16261057 Kaspar [1] ] developed by University of Hertfordshire is an example of social robot. He helps to children with autism disease to learn social behaviors using interactive games.
+
+The main goals of this project are:
+
+#  Presentation of latest development and technologies in the areas of Multi-Agent Systems (MAS), Internet of Things (IoT) and Social Robotics;
+#  Practical demonstration of interactive control and remote supervision of small robots, providing first-hand experience in discussed technologies;
+#  To facilitate stydy of available hardware and software platforms for implementation of small do-it-yourself (social) robots. 
+
+[[http://iproduct.org/wp-content/uploads/2015/03/IMG_0276.jpg]]
+
+Project will be implemented using following web and multimedia technologies: HTML 5, CSS 3 & HTML 5 JavaScript APIs – Canvas, Drag-and-Drop, Audio, Video, Geolocation, Local & Session Storage, Web Sosket, REST & AJAX, jQuery, Bootstrap/jQuery Mobile, Angular JS, JAX-RS Java REST API/ Node.js REST services. 
 
 
 === Internet Resources ===
