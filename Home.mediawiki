@@ -28,8 +28,15 @@ The main goals of this project are:
 ''Fig.1: LeJaRo - the IPT Lego® Java™<sup>*</sup> robot''
 
 === Used Technologies ===
+Two main robotics hardware platforms will be used during the project:
+* [http://www.lego.com/da-dk/mindstorms/?domainredir=mindstorms.lego.com Lego® Mindstorms®]
+* [http://www.raspberrypi.org/raspberry-pi-2-on-sale/ Raspberry Pi™ 2]
 
-Project will be implemented using following web and multimedia technologies: HTML 5, CSS 3 & HTML 5 JavaScript APIs – Canvas, Drag-and-Drop, Audio, Video, Geolocation, Local & Session Storage, Web Sosket, REST & AJAX, jQuery, Bootstrap/jQuery Mobile, Angular JS, JAX-RS Java REST API/ Node.js REST services. 
+However the course participants are free to use other embedded platforms as well. Particularly recommended are following platforms:
+* [http://www.arduino.cc/ Arduino]
+* [http://www.hardkernel.com/main/main.php ODROID]
+
+Project web '''robot control application''' will be implemented using following technologies: HTML 5, CSS 3 & HTML 5 JavaScript APIs – Canvas, Drag-and-Drop, Audio, Video, Geolocation, Local & Session Storage, Web Sosket, REST & AJAX, jQuery, Bootstrap/jQuery Mobile, Angular JS, JAX-RS Java REST API/ Node.js REST services. 
 
 
 === Resources ===
