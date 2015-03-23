@@ -1,1 +1,11 @@
 == Multi-Agent Systems & Social Robotics ==
+
+'''Internet of Things (IoT)''' and '''Social Robotics''' are regarded by many as the next major technological challenge – a wave of change comparable in effect to emergence of Internet itself.
+
+IoT is emerging as fusion of several technological tendencies in their inter-dependence:
+* Internet of Things & Mobility 
+* Social Robotics
+* Big Data, Analytics and Cloud Computing
+* Web Services & SOA Infrastructure
+
+Course '''Multi-Agent Systems & Social Robotics''' presents some of the above tendencies highlighting the area of '''social robotics'''. Social robots are interacting and communicating with people and/or other physical agents by following social rules and behaviors in accordance with the social role played by the robot. The social robots should be physically embodied in order to be able to participate in social interactions. Kaspar [1] developed by University of Hertfordshire can be appointed as an example of social robot. He helps to children with autism disease to learn social behaviors using interactive games.
