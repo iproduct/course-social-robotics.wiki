@@ -5,3 +5,8 @@
 # The Most Awesome Robots 20015 - [https://www.youtube.com/watch/S5AnWzjHtWA]
 # iRobot Roomba® Vacuum Cleaning Robot - [http://www.irobot.com/For-the-Home/Vacuum-Cleaning/Roomba.aspx]
 # Raspberry Pi Robotics #2: Zumo Robot - [https://www.youtube.com/watch?v=AZSiqj0NZgU]
+# Make: The Latest In Hobby Robotics 05 - [http://makezine.com/2011/04/12/the-latest-in-hobby-robotics-05/]
+# E3 2009: Project Natal Milo demo - [https://www.youtube.com/watch?v=CPIbGnBQcJY]
+# Microsoft demos the "brains" behind its new Kinect sensor: skeletal tracking - [https://www.youtube.com/watch?v=bdviGrPaQDQ]
+
+=== Lecture 2 - 4 - Intelligent Agents ===
