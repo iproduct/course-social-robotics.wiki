@@ -9,4 +9,4 @@
 # E3 2009: Project Natal Milo demo - [https://www.youtube.com/watch?v=CPIbGnBQcJY]
 # Microsoft demos the "brains" behind its new Kinect sensor: skeletal tracking - [https://www.youtube.com/watch?v=bdviGrPaQDQ]
 
-=== Lecture 2 - 4 - Intelligent Agents ===
+=== Lecture 2 - 4 - Intelligent Agents - Distinctive Features and Applications ===
