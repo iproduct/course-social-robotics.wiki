@@ -3,3 +3,5 @@
 === Lecture 1 - Introduction ===
 
 # The Most Awesome Robots 20015 - [https://www.youtube.com/watch/S5AnWzjHtWA]
+# iRobot Roomba® Vacuum Cleaning Robot - [http://www.irobot.com/For-the-Home/Vacuum-Cleaning/Roomba.aspx]
+# Raspberry Pi Robotics #2: Zumo Robot - [https://www.youtube.com/watch?v=AZSiqj0NZgU]
