@@ -15,7 +15,7 @@ Their goals of the course projects are:
 
 * The projects should be demonstrated during the last course in the end of course lesson, and could be further enhanced before the examination date.
 
-* The projects are using free and open source license - MIT / BSD / Eclipse / Apache / LGPL / GPL. They should be accompanied by two types of documentation (to be elaborated further) - full technical documentation (Developer guide) and user documentation (User guide), as well as short (up to 15 min) presentation of the project to be demonstrated during the examination session.
+* The projects and documentation are using free and open source / content licensing - MIT / BSD / Eclipse / Apache / LGPL / GPL / CC / Open Content Licenses ([http://opendefinition.org/licenses/]). They should be accompanied by two types of documentation (to be elaborated further) - full technical documentation (Developer guide) and user documentation (User guide), as well as short (up to 15 min) presentation of the project to be demonstrated during the examination session.
 
 * The topic and scope of the projects are freely proposed by participants, and after discussion are approved by the instructor before starting the project.
 
