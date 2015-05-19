@@ -17,4 +17,4 @@
 
 # [http://www.iproduct.org/courses/massr/MASSR_8.pdf Presentation 8: Interactions between Intelligent (Social) Agents. Game Theory]
 
-# [http://artint.info/index.html Artificial Intelligence: Foundations of Computational Agents - Ch. 10: Multiagent Systems]
+# [http://artint.info/html/ArtInt_234.html Artificial Intelligence: Foundations of Computational Agents - Ch. 10: Multiagent Systems]
