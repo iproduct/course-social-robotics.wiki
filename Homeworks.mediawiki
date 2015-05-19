@@ -18,5 +18,6 @@ In order to execute their tasks trading agents have to utilize different types o
 
 In order to be successful the trading agent has to be able to reason about the expected behavior of other agents (including the user).
 
+'''In this homework project''' the trading agents should be ''fully autonomous''. For simplicity there will be ''fixed (small) number of goods/stocks'' that are traded. You can choose either a commodity or stocks market for the simulation. 
 
    
