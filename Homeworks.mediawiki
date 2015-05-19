@@ -17,7 +17,7 @@ In order to execute their tasks trading agents have to utilize different types o
 * knowledge about personal preferences of the user, etc.
 
 
-'''In this homework project''' the trading agents should be ''fully autonomous''. For simplicity there will be ''fixed (small) number of goods/stocks'' that are traded. You can choose either a ''commodity, booking services or stocks market'' for the simulation. The theoretical background, mathematical formulas, and sample pseudo-code for bidding/selling decisions and price/dividend calculations can be based on the following publications:
+'''In this homework project''' the trading agents should be ''fully autonomous'' (no user interactions are involved). For simplicity there will be ''fixed (small) number of goods/stocks'' that are traded. You can choose either a ''commodity, booking services or stocks market'' for the simulation. The theoretical background, mathematical formulas, and sample pseudo-code for bidding/selling decisions and price/dividend calculations can be based on the following publications:
 # [http://deepblue.lib.umich.edu/bitstream/handle/2027.42/31402/0000319.pdf Artificial economic life: a simple model of a stockmarket - Palmer, Arthur, Holland, LeBaron, Tayler]
 # [http://www.aiecon.org/conference/aescs2009/articles/AESCS2009-21..pdf Designing and Validating an Agent-based Commodity Trading Simulation -  Cheng &  Lim]
 # [http://www.people.fas.harvard.edu/~ptoulis/harvard-homepage/content/mertacor_classic.pdf Mertacor: A Successful Autonomous Trading Agent - Toulis, Kehagias & Mitkas]
