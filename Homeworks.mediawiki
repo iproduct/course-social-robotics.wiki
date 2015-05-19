@@ -6,8 +6,8 @@
 
 A ''Trading Agent (TA)'' is an artificial computer-based information-processing agent that can procure/sell goods/stocks/services on behalf of the user and according to user's needs. TA can bid/sell in online auctions, or at comodity/stock exchange services. The simplest strategy can be to bid until the user's price limit is reached. More complex tasks may include stock portfolio handling and optimization, purchasing several complementary items (e.g. flight + hotel + rent-a-car). TA may also exhibit proactive behavior - e.g. they can constantly monitor the prices and buy/sell goods/stocks/service when most profitable/less expensive for the user.
 
-There are even competition for trading agents:
-* [http://tradingagents.eecs.umich.edu/ Trading Agent Competition], [http://tac.sics.se Older Site till 2012] - four contests: TAC SCM, Power TAC, TAC Ad Auctions, TAC Market Design.
+For more ambitious - there are competitions:
+* [http://tradingagents.eecs.umich.edu/ Trading Agent Competition], [http://tac.sics.se TAC - older site till 2012] - four contests: TAC SCM, Power TAC, TAC Ad Auctions, TAC Market Design.
 
 
 In terms of the black box definition of an agent in Figure 1.3, the trading agent has the following as inputs:
