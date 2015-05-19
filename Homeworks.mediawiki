@@ -4,7 +4,7 @@
 
 '''Project Goal:''' to implement a ''Multi-Agent System (MAS)'' simulation including ''Trading Agents (TA)'' with different trading strategies.
 
-A ''Trading Agent (TA)'' is an artificial computer-based information-processing agent that can procure/sell goods/stocks/services on behalf of the user and according to user's needs. TA can bid/sell in online auctions, or at comodity/stock exchange services. The simplest strategy can be to bid until the user's price limit is reached. More complex tasks may include stock portfolio handling and optimization, purchasing several complementary items (e.g. flight + hotel + rent-a-car). TA may also exhibit proactive behavior - e.g. they can constantly monitor the prices and buy/sell goods/stocks/service when most profitable/less expensive for the user. [ [http://artint.info/html/ArtInt_28.html Artificial Intelligence: Foundations of Computational Agents, Cambridge University Press, 2010] \]
+A ''Trading Agent (TA)'' is an artificial computer-based information-processing agent that can procure/sell goods/stocks/services on behalf of the user and according to user's needs. TA can bid/sell in online auctions, or at comodity/stock exchange services. The simplest strategy can be to bid until the user's price limit is reached. More complex tasks may include stock portfolio handling and optimization, purchasing several complementary items (e.g. flight + hotel + rent-a-car). TA may also exhibit proactive behavior - e.g. they can constantly monitor the prices and buy/sell goods/stocks/service when most profitable/less expensive for the user.TA has to be able to reason about the expected behavior of other agents (including the user if modeled as external agent).[ [http://artint.info/html/ArtInt_28.html Artificial Intelligence: Foundations of Computational Agents, Cambridge University Press, 2010] \]
 
 For more ambitious - there are TA competitions:
 * [http://tradingagents.eecs.umich.edu/ Trading Agent Competition], [http://tac.sics.se TAC (older site till 2012)] - four contests: TAC SCM, Power TAC, TAC Ad Auctions, TAC Market Design.
@@ -16,7 +16,6 @@ In order to execute their tasks trading agents have to utilize different types o
 * knowledge about temporal patterns in the particular market allowing to take decisions when to buy or sell;
 * knowledge about personal preferences of the user, etc.
 
-In order to be successful the trading agent has to be able to reason about the expected behavior of other agents (including the user).
 
 '''In this homework project''' the trading agents should be ''fully autonomous''. For simplicity there will be ''fixed (small) number of goods/stocks'' that are traded. You can choose either a commodity or stocks market for the simulation. 
 
