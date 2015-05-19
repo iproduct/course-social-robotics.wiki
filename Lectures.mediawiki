@@ -12,3 +12,8 @@
 === Lectures 2 - 4 - Intelligent Agents - Distinctive Features and Applications ===
 
 [http://iproduct.org/wp-content/uploads/2015/03/MASSR_1.pdf Presentation 1: Intelligent Agents]
+
+=== Lecture 8 - Intelligent Agents - Interactions between Intelligent (Social) Agents. Game Theory ===
+
+[http://www.iproduct.org/courses/massr/MASSR_8.pdf Presentation 8: Interactions between Intelligent (Social) Agents. Game Theory]
+[http://artint.info/index.html Artificial Intelligence: Foundations of Computational Agents]
