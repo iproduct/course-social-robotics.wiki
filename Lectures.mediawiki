@@ -22,3 +22,5 @@
 # [http://www.csee.umbc.edu/~finin/papers/papers/asama99tutorial.pdf Agent Communication Languages - Finin & Labrou, University of Maryland Baltimore County, 1999]
 
 # [http://turing.cs.pub.ro/mas_10/ Course Multi-Agent Systems at University Politehnica Bucharest]
+
+# [http://www.fipa.org/subgroups/ROFS-SG-docs/2007-TAAS-specifying-MAS.pdf Specifying Protocols for Multi-Agent Systems Interaction: In ACM Transactions on Autonomous and Adaptive Systems, 2007, Volume 2, Number 4]
