@@ -20,3 +20,5 @@
 # [http://artint.info/html/ArtInt_234.html Artificial Intelligence: Foundations of Computational Agents - Ch. 10: Multiagent Systems] - [http://artint.info/slides/ch10/lect1.pdf PPT Slides]
 
 # [http://www.csee.umbc.edu/~finin/papers/papers/asama99tutorial.pdf Agent Communication Languages - Finin & Labrou, University of Maryland Baltimore County, 1999]
+
+# [http://turing.cs.pub.ro/mas_10/ Course Multi-Agent Systems at University Politehnica Bucharest]
