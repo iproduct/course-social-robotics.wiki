@@ -24,3 +24,13 @@
 # [http://turing.cs.pub.ro/mas_10/ Course Multi-Agent Systems at University Politehnica Bucharest]
 
 # [http://www.fipa.org/subgroups/ROFS-SG-docs/2007-TAAS-specifying-MAS.pdf Specifying Protocols for Multi-Agent Systems Interaction - Poslad, In ACM Transactions on Autonomous and Adaptive Systems, 2007, Volume 2, Number 4]
+
+=== Lecture 9 - Learning Agents ===
+
+Presentations from "Artificial Intelligence: A Modern Approach" by Stuart Russell and Peter Norvig ([http://aima.cs.berkeley.edu/], [http://aima.cs.berkeley.edu/instructors.html]) 
+
+* Stuart Russell's (Berkeley) course slides in pdf format: 
+# [http://aima.eecs.berkeley.edu/slides-pdf/chapter18.pdf Ch.18: Learning from Examples]
+# [http://aima.eecs.berkeley.edu/slides-pdf/chapter20a.pdf Ch.20a: Learning Probabilistic Models]
+# [http://aima.eecs.berkeley.edu/slides-pdf/chapter20b.pdf Ch.20b: Neural Networks]
+
