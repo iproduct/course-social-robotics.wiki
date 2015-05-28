@@ -17,7 +17,7 @@ Their goals of the course projects are:
 
 * Brief proposal (2-3 pages) should be presented for each project including the description of the robots/agents/devices that will be developed/programmed as part of the project. The proposal should include a description of the idea and description of the agent system to be developed in the following formats:
 ** CASE (Context-Actuators-Sensors-Environment) = externally observable agent(s) and environment characteristics as as presented in [http://aima.eecs.berkeley.edu/slides-pdf/chapter02.pdf AIMA book - chapter 2 PPT slides]
-** PAGE (Perceptions-Actions-Goal-Environment) + internal agent representations (including robot architecture as described in [http://www.cs.berkeley.edu/~russell/aima1e/chapter02.pdf AIMA book - chapter 2];
+** PAGE (Perceptions-Actions-Goal-Environment) + internal agent representations (including robot architecture & environment characteristics, as described in [http://www.cs.berkeley.edu/~russell/aima1e/chapter02.pdf AIMA book - chapter 2];
 
 * The projects should be demonstrated during the last course lesson, and could be further enhanced before the examination date.
 
