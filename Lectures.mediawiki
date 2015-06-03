@@ -34,8 +34,6 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 
 ==== Additional Materials ====
 
-# [http://aima.eecs.berkeley.edu/slides-pdf/chapter02.pdf Chapter 02 (AIMA, 3-rd ed.): "Intelligent Agents" - Stuart Russell's (Berkeley) course slides in pdf format] - PEAS (Performance Measure, Environment, Actuators, Sensors) external (blackbox) description of IAs, different types of environments and agent architectures.
-
 # Additional materials: Presentations, sample Java™ code, and other resources from "Artificial Intelligence: A Modern Approach" by Stuart Russell and Peter Norvig ([http://aima.cs.berkeley.edu/], [http://aima.cs.berkeley.edu/instructors.html]) 
 
 
