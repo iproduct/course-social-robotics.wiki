@@ -34,9 +34,9 @@
 # [http://robolabo.etsit.upm.es/asignaturas/lari/papers/Brooks86RobustLayeredControl.pdf 
 Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE Journal of Robotics and Automation, RA-2(1):14-23]
 
-# [http://www.freelug.net/IMG/pdf/A_Robust_Layered_Control_System_-_Brooks_AI_Memo864.pdf A robust layered control system for a mobile robot. A.I. Memo 864, MIT, 1985] (extended version of paper).
+# [http://www.freelug.net/IMG/pdf/A_Robust_Layered_Control_System_-_Brooks_AI_Memo864.pdf A robust layered control system for a mobile robot. A.I. Memo 864, MIT, 1985 (extended version of the paper)].
 
-#[]
+# [https://books.google.bg/books?id=cK-1pavJW98C&pg=PA3-IA4&dq=Elephants+Don%27t+Play+Chess&hl=en#v=onepage&q=Elephants%20Don%27t%20Play%20Chess&f=false Brooks, R.A. (1990). "Elephants Don't Play Chess". Designing Autonomous Agents: Theory and Practice from Biology to Engineering and Back (MIT Press). ISBN 978-0-262-63135-8. Retrieved 2013-11-23]
 
 ==== Additional Materials ====
 
