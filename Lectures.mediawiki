@@ -13,9 +13,26 @@
 
 # [http://iproduct.org/wp-content/uploads/2015/03/MASSR_1.pdf Presentation 1: Intelligent Agents]
 
+==== Intelligent Agents ====
+
 # [http://www.cs.berkeley.edu/~russell/aima1e/chapter02.pdf Chapter 02: "Intelligent Agents" form "Artificial Intelligence: A Modern Approach" by Stuart Russell and Peter Norvig, 1-st ed.]
 
 # [http://www.cs.berkeley.edu/~russell/slides/chapter02.pdf Chapter 02 (AIMA, 1-st ed.): "Intelligent Agents" - Stuart Russell's (Berkeley) course slides in pdf format] - PAGE (Perceptions, Actions, Goals, Environment) internal (glassbox) description of IAs, different types of environments and agent architectures.
+
+# [http://aima.eecs.berkeley.edu/slides-pdf/chapter02.pdf Chapter 02 (AIMA, 3-rd ed.): "Intelligent Agents" - Stuart Russell's (Berkeley) course slides in pdf format] - PEAS (Performance Measure, Environment, Actuators, Sensors) external (blackbox) description of IAs, different types of environments and agent architectures.
+
+==== Planning robots - STRIPS ====
+
+# [http://en.wikipedia.org/wiki/STRIPS STRIPS (Stanford Research Institute Problem Solver) is an automated planner developed by Fikes and Nilsson, 1971 in Wikipedia]
+
+# [http://aima.cs.berkeley.edu/2nd-ed/newchap11.pdf Chapter 11: "Planning" form "Artificial Intelligence: A Modern Approach" by Stuart Russell and Peter Norvig, 2-nd ed.]
+
+==== Reactive Agents - Subsumption Architecture (Brooks, 1986) ====
+
+# [http://robolabo.etsit.upm.es/asignaturas/lari/papers/Brooks86RobustLayeredControl.pdf 
+Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE Journal of Robotics and Automation, RA-2(1):14-23]
+
+==== Additional Materials ====
 
 # [http://aima.eecs.berkeley.edu/slides-pdf/chapter02.pdf Chapter 02 (AIMA, 3-rd ed.): "Intelligent Agents" - Stuart Russell's (Berkeley) course slides in pdf format] - PEAS (Performance Measure, Environment, Actuators, Sensors) external (blackbox) description of IAs, different types of environments and agent architectures.
 
