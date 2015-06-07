@@ -11,9 +11,9 @@
 
 === Lectures 2 - 4 - Intelligent Agents - Distinctive Features and Applications ===
 
-# [http://iproduct.org/wp-content/uploads/2015/03/MASSR_1.pdf Intelligent Agents - presentation by Trayan Iliev, IPT, 2015 (.PDF, in Bulgarian)]
+# [http://iproduct.org/wp-content/uploads/2015/03/MASSR_1.pdf Intelligent Agents - presentation by Trayan Iliev, IPT, 2015 (.PDF, in Bulgarian).]
 
-# [http://iproduct.org/wp-content/uploads/2015/06/Iliev-IPT-Agents.pdf Intelligent Agents - Distinctive Features and Applications by Trayan Iliev (unpublished paper, .PDF), IPT – Intellectual Products & Technologies, 2006]
+# [http://iproduct.org/wp-content/uploads/2015/06/Iliev-IPT-Agents.pdf Intelligent Agents - Distinctive Features and Applications by Trayan Iliev (unpublished paper, .PDF), IPT – Intellectual Products & Technologies, 2006.]
 
 
 ==== Intelligent Agents ====
