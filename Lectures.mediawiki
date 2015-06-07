@@ -2,7 +2,7 @@
 
 === Lecture 1 - Introduction ===
 
-# The Most Awesome Robots 20015 - [https://www.youtube.com/watch/S5AnWzjHtWA]
+# The Most Awesome Robots 2015 - [https://www.youtube.com/watch/S5AnWzjHtWA]
 # iRobot Roomba® Vacuum Cleaning Robot - [http://www.irobot.com/For-the-Home/Vacuum-Cleaning/Roomba.aspx]
 # Raspberry Pi Robotics #2: Zumo Robot - [https://www.youtube.com/watch?v=AZSiqj0NZgU]
 # Make: The Latest In Hobby Robotics 05 - [http://makezine.com/2011/04/12/the-latest-in-hobby-robotics-05/]
@@ -18,7 +18,7 @@
 
 ==== Intelligent Agents ====
 
-# [http://www.cs.berkeley.edu/~russell/aima1e/chapter02.pdf Chapter 02: "Intelligent Agents" form "Artificial Intelligence: A Modern Approach" by Stuart Russell and Peter Norvig, 1-st ed.]
+# [http://www.cs.berkeley.edu/~russell/aima1e/chapter02.pdf Chapter 02: "Intelligent Agents" form "Artificial Intelligence: A Modern Approach" (AIMA) by Stuart Russell and Peter Norvig, 1-st ed.]
 
 # [http://www.cs.berkeley.edu/~russell/slides/chapter02.pdf Chapter 02 (AIMA, 1-st ed.): "Intelligent Agents" - Stuart Russell's (Berkeley) course slides in pdf format] - PAGE (Perceptions, Actions, Goals, Environment) internal (glassbox) description of IAs, different types of environments and agent architectures.
 
@@ -48,8 +48,11 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 # [http://aima.cs.berkeley.edu/2nd-ed/newchap07.pdf Chapter 07: "Logical Agents" form "Artificial Intelligence: A Modern Approach" by Stuart Russell and Peter Norvig, 2-nd ed.]
 
 === Lecture 5 - Small Robots Platforms: Lego® Mindstorms® EV3, Raspberry Pi™, Arduino. ===
+
 ==== Programming Lego® robots in Java®: leJOS – Wifi configuration, using sensors, motors, tools. Accessing EV3 using SSH. Sample programs. ====
+
 ==== Opensource Hardware and Software: Arduino - GPIO, Sensors and Effectors. Communication Protocols (UART, Serial, USB, SPI, I2C). Using Arduino IDE. ====
+
 ==== Raspberry Pi™ 2 Model B - an IoT & Robotics Platform with Higher Computational Capabilities. Installing Raspbian. Integration of Different Hardware Modules - LCD, Ultarsound and Infrared Distance Sensors, Motor Drivers, Compass/Gyroscope/Accelerometer. Raspberry Pi - Arduino Integration. ====
 
 
@@ -59,7 +62,13 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 
 # [http://www.mindviewinc.com/TIJ4/CodeInstructions.html Thinking in Java - 4-th ed. source code from concurrency chapter by Bruce Eckel, MindView.com]
 
-=== Lecture 9 - Intelligent Agents - Interactions between Intelligent (Social) Agents. Game Theory ===
+
+=== Lecture 7 - Reactive programming. Actor Model for building reactive (event-driven, scalable, resilient and adaptive) applications. Akka toolkit for building massively concurrent, distributed, and robust event-driven applications. Actors – references, state, behavior, subordinate actors, supervision, interruption. One-For-One Strategy and All-For-One control strategies. Task delegation. Actor references, paths and addresses. Actor lifecycle - DeathWatch. Message passing and receiving – tell, ask, reply. Swapping dynamic behaviors - become and unbecome (State pattern). Message routers. Mailboxes. Finite state machines implementation using actors. Data persistence – processor, view, streams, channel, journal, snapshot store, event sourcing. ===
+
+
+
+
+=== Lecture 10 - Intelligent Agents - Interactions between Intelligent (Social) Agents. Game Theory ===
 
 # [http://www.iproduct.org/courses/massr/MASSR_8.pdf Interactions between Intelligent (Social) Agents. Game Theory - presentation by Trayan Iliev, IPT, 2015 (.PDF, in Bulgarian)]
 
@@ -68,7 +77,7 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 # [http://turing.cs.pub.ro/mas_10/ Course Multi-Agent Systems at University Politehnica Bucharest]
 
 
-=== Lecture 10 - Learning Agents ===
+=== Lecture 11 - Learning Agents ===
 
 Presentations from "Artificial Intelligence: A Modern Approach" by Stuart Russell and Peter Norvig ([http://aima.cs.berkeley.edu/], [http://aima.cs.berkeley.edu/instructors.html]) 
 
@@ -78,7 +87,7 @@ Presentations from "Artificial Intelligence: A Modern Approach" by Stuart Russel
 # [http://aima.eecs.berkeley.edu/slides-pdf/chapter20b.pdf Ch.20b: Neural Networks]
 
 
-=== Lectures 11 - 12 - Belief–Desire–Intention (BDI) Model of Practical Reasoning. Agent Communication Languages. DARPA ACL. FIPA Standards. FIPA ACL. JADE ===
+=== Lectures 12 - Belief–Desire–Intention (BDI) Model of Practical Reasoning. Agent Communication Languages. DARPA ACL. FIPA Standards. FIPA ACL. JADE ===
 
 # [http://www.csee.umbc.edu/~finin/papers/papers/asama99tutorial.pdf Agent Communication Languages - Finin & Labrou, University of Maryland Baltimore County, 1999]
 
