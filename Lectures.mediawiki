@@ -71,6 +71,11 @@ Presentations from "Artificial Intelligence: A Modern Approach" by Stuart Russel
 
 # [http://www.agilemethod.csie.ncu.edu.tw/download/agent/fipacommunicativeacts.ppt FIPA Communicative Acts (CA) presentation by SEC (.PPT)]
 
+# [http://www.pa.icar.cnr.it/cossentino/mas/mas/fipa%20platform.ppt FIPA Agents and Platform presentation by M. Cossentino, ICAR - C.N.R. Palermo]
+
+# [www.agentlink.org/casa/casadocuments/CASA-03-IEEE_FIPA.ppt FIPA IEEE Standardization Activities - AgentLink.org]
+
+
 # [http://www.fipa.org/subgroups/ROFS-SG-docs/2007-TAAS-specifying-MAS.pdf Specifying Protocols for Multi-Agent Systems Interaction - Poslad, In ACM Transactions on Autonomous and Adaptive Systems, 2007, Volume 2, Number 4]
 
 === Lecture 11 (Discussion) - Agent Perspectives ===
