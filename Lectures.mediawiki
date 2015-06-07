@@ -11,7 +11,7 @@
 
 === Lectures 2 - 4 - Intelligent Agents - Distinctive Features and Applications ===
 
-# [http://iproduct.org/wp-content/uploads/2015/03/MASSR_1.pdf Presentation 1: Intelligent Agents]
+# [http://iproduct.org/wp-content/uploads/2015/03/MASSR_1.pdf Presentation 1: Intelligent Agents (.PDF, in Bulgarian)]
 
 # [http://iproduct.org/wp-content/uploads/2015/06/Iliev-IPT-Agents.pdf Intelligent Agents - Distinctive Features and Applications by Trayan Iliev (unpublished paper, .PDF), 2006, IPT – Intellectual Products & Technologies]
 
@@ -50,16 +50,16 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 === Lecture 5 - ===
 
 
-=== Lecture 8 - Intelligent Agents - Interactions between Intelligent (Social) Agents. Game Theory ===
+=== Lecture 9 - Intelligent Agents - Interactions between Intelligent (Social) Agents. Game Theory ===
 
-# [http://www.iproduct.org/courses/massr/MASSR_8.pdf Presentation 8: Interactions between Intelligent (Social) Agents. Game Theory]
+# [http://www.iproduct.org/courses/massr/MASSR_8.pdf Presentation 8: Interactions between Intelligent (Social) Agents. Game Theory (.PDF, in Bulgarian)]
 
 # [http://artint.info/html/ArtInt_234.html Artificial Intelligence: Foundations of Computational Agents - Ch. 10: Multiagent Systems - Poole & Mackworth] - [http://artint.info/slides/ch10/lect1.pdf PPT Slides]
 
 # [http://turing.cs.pub.ro/mas_10/ Course Multi-Agent Systems at University Politehnica Bucharest]
 
 
-=== Lecture 9 - Learning Agents ===
+=== Lecture 10 - Learning Agents ===
 
 Presentations from "Artificial Intelligence: A Modern Approach" by Stuart Russell and Peter Norvig ([http://aima.cs.berkeley.edu/], [http://aima.cs.berkeley.edu/instructors.html]) 
 
@@ -93,7 +93,7 @@ Presentations from "Artificial Intelligence: A Modern Approach" by Stuart Russel
 
 === Lecture 13 Knowledge Representation Using Ontologies. W3C Semantic Web Project. Resource Description Framework (RDF). Web Ontology Language (OWL). Protege ===
 
-# [http://iproduct.org/pdf/IPT_SemanticWeb.pdf W3C Semantic Web Technologies - RDF and OWL presentation by Trayan Iliev, IPT – Intellectual Products & Technologies, 2007 (.PDF)]
+# [http://iproduct.org/pdf/IPT_SemanticWeb.pdf W3C Semantic Web Technologies - RDF and OWL presentation by Trayan Iliev, IPT – Intellectual Products & Technologies, 2007 (.PDF, in Bulgarian)]
 
 === Lecture 14 (Discussion) - Agent Perspectives ===
 
