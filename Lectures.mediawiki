@@ -44,17 +44,15 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 
 # [http://aima.cs.berkeley.edu/2nd-ed/newchap07.pdf Chapter 07: "Logical Agents" form "Artificial Intelligence: A Modern Approach" by Stuart Russell and Peter Norvig, 2-nd ed.]
 
+
 === Lecture 8 - Intelligent Agents - Interactions between Intelligent (Social) Agents. Game Theory ===
 
 # [http://www.iproduct.org/courses/massr/MASSR_8.pdf Presentation 8: Interactions between Intelligent (Social) Agents. Game Theory]
 
 # [http://artint.info/html/ArtInt_234.html Artificial Intelligence: Foundations of Computational Agents - Ch. 10: Multiagent Systems - Poole & Mackworth] - [http://artint.info/slides/ch10/lect1.pdf PPT Slides]
 
-# [http://www.csee.umbc.edu/~finin/papers/papers/asama99tutorial.pdf Agent Communication Languages - Finin & Labrou, University of Maryland Baltimore County, 1999]
-
 # [http://turing.cs.pub.ro/mas_10/ Course Multi-Agent Systems at University Politehnica Bucharest]
 
-# [http://www.fipa.org/subgroups/ROFS-SG-docs/2007-TAAS-specifying-MAS.pdf Specifying Protocols for Multi-Agent Systems Interaction - Poslad, In ACM Transactions on Autonomous and Adaptive Systems, 2007, Volume 2, Number 4]
 
 === Lecture 9 - Learning Agents ===
 
@@ -65,4 +63,9 @@ Presentations from "Artificial Intelligence: A Modern Approach" by Stuart Russel
 # [http://aima.eecs.berkeley.edu/slides-pdf/chapter20a.pdf Ch.20a: Learning Probabilistic Models]
 # [http://aima.eecs.berkeley.edu/slides-pdf/chapter20b.pdf Ch.20b: Neural Networks]
 
-==== Agent Communication Languages. DARPA ACL. FIPA. FIPA ACL ====
+
+=== Lecture 10 - Agent Communication Languages. DARPA ACL. FIPA standards. FIPA ACL ===
+
+# [http://www.csee.umbc.edu/~finin/papers/papers/asama99tutorial.pdf Agent Communication Languages - Finin & Labrou, University of Maryland Baltimore County, 1999]
+
+# [http://www.fipa.org/subgroups/ROFS-SG-docs/2007-TAAS-specifying-MAS.pdf Specifying Protocols for Multi-Agent Systems Interaction - Poslad, In ACM Transactions on Autonomous and Adaptive Systems, 2007, Volume 2, Number 4]
