@@ -11,7 +11,7 @@
 
 === Lectures 2 - 4 - Intelligent Agents - Distinctive Features and Applications ===
 
-# [http://iproduct.org/wp-content/uploads/2015/03/MASSR_1.pdf Intelligent Agents presentation by Trayan Iliev, IPT, 2015 (.PDF, in Bulgarian)]
+# [http://iproduct.org/wp-content/uploads/2015/03/MASSR_1.pdf Intelligent Agents - presentation by Trayan Iliev, IPT, 2015 (.PDF, in Bulgarian)]
 
 # [http://iproduct.org/wp-content/uploads/2015/06/Iliev-IPT-Agents.pdf Intelligent Agents - Distinctive Features and Applications by Trayan Iliev (unpublished paper, .PDF), 2006, IPT – Intellectual Products & Technologies]
 
@@ -55,7 +55,7 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 
 === Lecture 6 - Programming Multithreaded Applications in Java™ ===
 
-# [http://iproduct.org/wp-content/uploads/2015/06/IPT_Java_Multithreading.pdf Programming Multithreaded Applications in Java™ presentation by Trayan Iliev, IPT, 2015 (.PDF, in Bulgarian)]
+# [http://iproduct.org/wp-content/uploads/2015/06/IPT_Java_Multithreading.pdf Programming Multithreaded Applications in Java™ - presentation by Trayan Iliev, IPT, 2015 (.PDF, in Bulgarian)]
 
 # [http://www.mindviewinc.com/TIJ4/CodeInstructions.html Thinking in Java - 4-th ed. source code from concurrency chapter by Bruce Eckel, MindView.com]
 
