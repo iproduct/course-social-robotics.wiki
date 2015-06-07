@@ -55,7 +55,9 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 
 === Lecture 6 - Programming Multithreaded Applications in Java™ ===
 
-# [http://iproduct.org/wp-content/uploads/2015/06/IPT_Java_Multithreading.pdf Programming Multithreaded Applications in Java™ presentation by Trayan Iliev, IPT, 2015]
+# [http://iproduct.org/wp-content/uploads/2015/06/IPT_Java_Multithreading.pdf Programming Multithreaded Applications in Java™ presentation by Trayan Iliev, IPT, 2015 (.PDF, in Bulgarian)]
+
+# [http://www.mindviewinc.com/TIJ4/CodeInstructions.html Thinking in Java - 4-th ed. source code from concurrency chapter by Bruce Eckel, MindView.com]
 
 === Lecture 9 - Intelligent Agents - Interactions between Intelligent (Social) Agents. Game Theory ===
 
