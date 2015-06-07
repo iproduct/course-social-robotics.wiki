@@ -53,6 +53,10 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 ==== Raspberry Pi™ 2 Model B - an IoT & Robotics Platform with Higher Computational Capabilities. Installing Raspbian. Integration of Different Hardware Modules - LCD, Ultarsound and Infrared Distance Sensors, Motor Drivers, Compass/Gyroscope/Accelerometer. Raspberry Pi - Arduino Integration. ====
 
 
+=== Lecture 6 - Programming Multithreaded Applications in Java™ ===
+
+# [http://iproduct.org/wp-content/uploads/2015/06/IPT_Java_Multithreading.pdf Programming Multithreaded Applications in Java™ presentation by Trayan Iliev, IPT, 2015]
+
 === Lecture 9 - Intelligent Agents - Interactions between Intelligent (Social) Agents. Game Theory ===
 
 # [http://www.iproduct.org/courses/massr/MASSR_8.pdf Presentation 8: Interactions between Intelligent (Social) Agents. Game Theory (.PDF, in Bulgarian)]
