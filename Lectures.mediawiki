@@ -68,7 +68,7 @@ Presentations from "Artificial Intelligence: A Modern Approach" by Stuart Russel
 
 # [http://www.csee.umbc.edu/~finin/papers/papers/asama99tutorial.pdf Agent Communication Languages - Finin & Labrou, University of Maryland Baltimore County, 1999]
 
-# [http://www.agilemethod.csie.ncu.edu.tw/download/agent/fipacommunicativeacts.ppt FIPA Communicative Acts (CA) - .PPT]
+# [http://www.agilemethod.csie.ncu.edu.tw/download/agent/fipacommunicativeacts.ppt FIPA Communicative Acts (CA) presentation by SEC (.PPT)]
 
 # [http://www.fipa.org/subgroups/ROFS-SG-docs/2007-TAAS-specifying-MAS.pdf Specifying Protocols for Multi-Agent Systems Interaction - Poslad, In ACM Transactions on Autonomous and Adaptive Systems, 2007, Volume 2, Number 4]
 
