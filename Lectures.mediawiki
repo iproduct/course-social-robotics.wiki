@@ -13,7 +13,7 @@
 
 # [http://iproduct.org/wp-content/uploads/2015/03/MASSR_1.pdf Presentation 1: Intelligent Agents]
 
-# [http://iproduct.org/wp-content/uploads/2015/06/Iliev-IPT-Agents-2006.pdf Intelligent Agents - Distinctive Features and Applications by Trayan Iliev, Copyright &copy;  2006 by IPT – Intellectual Products & Technologies Ltd. (.PDF)]
+# [http://iproduct.org/wp-content/uploads/2015/06/Iliev-IPT-Agents-2006.pdf Intelligent Agents - Distinctive Features and Applications by Trayan Iliev (Unpublished paper, .PDF), Copyright &copy;  2006 by IPT – Intellectual Products & Technologies Ltd. All rights reserved.]
 
 
 ==== Intelligent Agents ====
@@ -47,7 +47,7 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 
 # [http://aima.cs.berkeley.edu/2nd-ed/newchap07.pdf Chapter 07: "Logical Agents" form "Artificial Intelligence: A Modern Approach" by Stuart Russell and Peter Norvig, 2-nd ed.]
 
-=== Lecture 5 - 
+=== Lecture 5 - ===
 
 
 === Lecture 8 - Intelligent Agents - Interactions between Intelligent (Social) Agents. Game Theory ===
