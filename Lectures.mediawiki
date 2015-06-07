@@ -45,6 +45,8 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 
 # [http://aima.cs.berkeley.edu/2nd-ed/newchap07.pdf Chapter 07: "Logical Agents" form "Artificial Intelligence: A Modern Approach" by Stuart Russell and Peter Norvig, 2-nd ed.]
 
+=== Lecture 5 - 
+
 
 === Lecture 8 - Intelligent Agents - Interactions between Intelligent (Social) Agents. Game Theory ===
 
@@ -65,7 +67,7 @@ Presentations from "Artificial Intelligence: A Modern Approach" by Stuart Russel
 # [http://aima.eecs.berkeley.edu/slides-pdf/chapter20b.pdf Ch.20b: Neural Networks]
 
 
-=== Lectures 10 -11 - Agent Communication Languages. DARPA ACL. FIPA Standards. FIPA ACL. JADE ===
+=== Lectures 10 -11 - Belief–Desire–Intention (BDI) Model of Practical Reasoning. Agent Communication Languages. DARPA ACL. FIPA Standards. FIPA ACL. JADE ===
 
 # [http://www.csee.umbc.edu/~finin/papers/papers/asama99tutorial.pdf Agent Communication Languages - Finin & Labrou, University of Maryland Baltimore County, 1999]
 
