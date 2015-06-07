@@ -69,7 +69,7 @@ Presentations from "Artificial Intelligence: A Modern Approach" by Stuart Russel
 # [http://aima.eecs.berkeley.edu/slides-pdf/chapter20b.pdf Ch.20b: Neural Networks]
 
 
-=== Lectures 10 -11 - Belief–Desire–Intention (BDI) Model of Practical Reasoning. Agent Communication Languages. DARPA ACL. FIPA Standards. FIPA ACL. JADE ===
+=== Lectures 11 - 12 - Belief–Desire–Intention (BDI) Model of Practical Reasoning. Agent Communication Languages. DARPA ACL. FIPA Standards. FIPA ACL. JADE ===
 
 # [http://www.csee.umbc.edu/~finin/papers/papers/asama99tutorial.pdf Agent Communication Languages - Finin & Labrou, University of Maryland Baltimore County, 1999]
 
