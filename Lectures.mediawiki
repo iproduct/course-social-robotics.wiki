@@ -13,7 +13,6 @@
 
 # [http://iproduct.org/wp-content/uploads/2015/03/MASSR_1.pdf Presentation 1: Intelligent Agents]
 
-# [http://www.agentlink.org/roadmap/al3rm.pdf Agentlink Roadmap: www.agentlink.org]
 
 ==== Intelligent Agents ====
 
@@ -74,4 +73,7 @@ Presentations from "Artificial Intelligence: A Modern Approach" by Stuart Russel
 
 # [http://www.fipa.org/subgroups/ROFS-SG-docs/2007-TAAS-specifying-MAS.pdf Specifying Protocols for Multi-Agent Systems Interaction - Poslad, In ACM Transactions on Autonomous and Adaptive Systems, 2007, Volume 2, Number 4]
 
+=== Lecture 11 - Agent Perspectives ===
+
+# [http://www.agentlink.org/roadmap/al3rm.pdf Agentlink Roadmap: www.agentlink.org]
 
