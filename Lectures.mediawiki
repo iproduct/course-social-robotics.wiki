@@ -65,18 +65,27 @@ Presentations from "Artificial Intelligence: A Modern Approach" by Stuart Russel
 # [http://aima.eecs.berkeley.edu/slides-pdf/chapter20b.pdf Ch.20b: Neural Networks]
 
 
-=== Lecture 10 - Agent Communication Languages. DARPA ACL. FIPA Standards. FIPA ACL ===
+=== Lecture 10 - Agent Communication Languages. DARPA ACL. FIPA Standards. FIPA ACL. JADE ===
 
 # [http://www.csee.umbc.edu/~finin/papers/papers/asama99tutorial.pdf Agent Communication Languages - Finin & Labrou, University of Maryland Baltimore County, 1999]
 
 # [http://www.agilemethod.csie.ncu.edu.tw/download/agent/fipacommunicativeacts.ppt FIPA Communicative Acts (CA) presentation by SEC (.PPT)]
 
-# [http://www.pa.icar.cnr.it/cossentino/mas/mas/fipa%20platform.ppt FIPA Agents and Platform presentation by M. Cossentino, ICAR - C.N.R. Palermo]
+# [http://www.dcs.kcl.ac.uk/staff/mml/absd/slides/ABSD-chap5.ppt Agent Based Software Development presentation by Michael Luck, Ronald Ashri and Mark d’Inverno (.PPT)]
 
-# [http://www.agentlink.org/casa/casadocuments/CASA-03-IEEE_FIPA.ppt FIPA IEEE Standardization Activities - AgentLink.org]
+# [http://www.objs.com/agent/00-12-06.ppt FIPA Abstract Architecture presentation at London FIPA meeting, January 24-29, 2000, from: TC-A members (.PPT)]
 
+# [http://www.pa.icar.cnr.it/cossentino/mas/mas/fipa%20platform.ppt FIPA Agents and Platform presentation by M. Cossentino, ICAR - C.N.R. Palermo (.PPT)]
 
-# [http://www.fipa.org/subgroups/ROFS-SG-docs/2007-TAAS-specifying-MAS.pdf Specifying Protocols for Multi-Agent Systems Interaction - Poslad, In ACM Transactions on Autonomous and Adaptive Systems, 2007, Volume 2, Number 4]
+# [http://www.agentlink.org/casa/casadocuments/CASA-03-IEEE_FIPA.ppt FIPA IEEE Standardization Activities - AgentLink.org (.PPT)]
+
+# [http://www.fipa.org/subgroups/ROFS-SG-docs/2007-TAAS-specifying-MAS.pdf Specifying Protocols for Multi-Agent Systems Interaction - Poslad, In ACM Transactions on Autonomous and Adaptive Systems, 2007, Volume 2, Number 4 (.PDF)]
+
+# [http://en.wikipedia.org/wiki/FIPA FIPA page in Wikipedia (includes links to different FIPA-compliant implementation platforms)]
+
+# [http://en.wikipedia.org/wiki/FIPA Java Agent DEvelopment Framework (JADE) page in Wikipedia]
+
+# [ismp.csie.ncku.edu.tw/professor/course2009/JADE.ppt Introduction of  Java Agent Development Environment (JADE) presentation by Po-Cheng Huang (.PPT)]
 
 === Lecture 11 (Discussion) - Agent Perspectives ===
 
