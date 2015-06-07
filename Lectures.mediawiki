@@ -65,7 +65,7 @@ Presentations from "Artificial Intelligence: A Modern Approach" by Stuart Russel
 # [http://aima.eecs.berkeley.edu/slides-pdf/chapter20b.pdf Ch.20b: Neural Networks]
 
 
-=== Lecture 10 - Agent Communication Languages. DARPA ACL. FIPA Standards. FIPA ACL. JADE ===
+=== Lectures 10 -11 - Agent Communication Languages. DARPA ACL. FIPA Standards. FIPA ACL. JADE ===
 
 # [http://www.csee.umbc.edu/~finin/papers/papers/asama99tutorial.pdf Agent Communication Languages - Finin & Labrou, University of Maryland Baltimore County, 1999]
 
@@ -87,7 +87,7 @@ Presentations from "Artificial Intelligence: A Modern Approach" by Stuart Russel
 
 # [http://ismp.csie.ncku.edu.tw/professor/course2009/JADE.ppt Introduction of  Java Agent Development Environment (JADE) presentation by Po-Cheng Huang (.PPT)]
 
-=== Lecture 11 (Discussion) - Agent Perspectives ===
+=== Lecture 12 (Discussion) - Agent Perspectives ===
 
 # [http://www.agentlink.org/roadmap/al3rm.pdf Agentlink Roadmap: www.agentlink.org]
 
