@@ -65,3 +65,4 @@ Presentations from "Artificial Intelligence: A Modern Approach" by Stuart Russel
 # [http://aima.eecs.berkeley.edu/slides-pdf/chapter20a.pdf Ch.20a: Learning Probabilistic Models]
 # [http://aima.eecs.berkeley.edu/slides-pdf/chapter20b.pdf Ch.20b: Neural Networks]
 
+==== Agent Communication Languages. DARPA ACL. FIPA. FIPA ACL ====
