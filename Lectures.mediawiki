@@ -11,7 +11,7 @@
 
 === Lectures 2 - 4 - Intelligent Agents - Distinctive Features and Applications ===
 
-# [http://iproduct.org/wp-content/uploads/2015/03/MASSR_1.pdf Presentation 1: Intelligent Agents (.PDF, in Bulgarian)]
+# [http://iproduct.org/wp-content/uploads/2015/03/MASSR_1.pdf Intelligent Agents presentation by Trayan Iliev, IPT, 2015 (.PDF, in Bulgarian)]
 
 # [http://iproduct.org/wp-content/uploads/2015/06/Iliev-IPT-Agents.pdf Intelligent Agents - Distinctive Features and Applications by Trayan Iliev (unpublished paper, .PDF), 2006, IPT – Intellectual Products & Technologies]
 
@@ -61,7 +61,7 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 
 === Lecture 9 - Intelligent Agents - Interactions between Intelligent (Social) Agents. Game Theory ===
 
-# [http://www.iproduct.org/courses/massr/MASSR_8.pdf Presentation 8: Interactions between Intelligent (Social) Agents. Game Theory (.PDF, in Bulgarian)]
+# [http://www.iproduct.org/courses/massr/MASSR_8.pdf Interactions between Intelligent (Social) Agents. Game Theory - presentation by Trayan Iliev, IPT, 2015 (.PDF, in Bulgarian)]
 
 # [http://artint.info/html/ArtInt_234.html Artificial Intelligence: Foundations of Computational Agents - Ch. 10: Multiagent Systems - Poole & Mackworth] - [http://artint.info/slides/ch10/lect1.pdf PPT Slides]
 
