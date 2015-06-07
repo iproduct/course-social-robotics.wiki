@@ -91,7 +91,9 @@ Presentations from "Artificial Intelligence: A Modern Approach" by Stuart Russel
 
 # [http://ismp.csie.ncku.edu.tw/professor/course2009/JADE.ppt Introduction of  Java Agent Development Environment (JADE) presentation by Po-Cheng Huang (.PPT)]
 
-=== Lecture 12 (Discussion) - Agent Perspectives ===
+=== Lecture 13 Knowledge Representation Using Ontologies. W3C Semantic Web Project. Resource Description Framework (RDF). Web Ontology Language (OWL). Protege ===
+
+=== Lecture 14 (Discussion) - Agent Perspectives ===
 
 # [http://www.agentlink.org/roadmap/al3rm.pdf Agentlink Roadmap: www.agentlink.org]
 
