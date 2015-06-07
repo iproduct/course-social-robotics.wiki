@@ -13,6 +13,8 @@
 
 # [http://iproduct.org/wp-content/uploads/2015/03/MASSR_1.pdf Presentation 1: Intelligent Agents]
 
+# [http://iproduct.org/wp-content/uploads/2015/06/Iliev-IPT-Agents-2006.pdf Intelligent Agents - Distinctive Features and Applications by Trayan Iliev, Copyright &copy;  2006 by IPT – Intellectual Products & Technologies Ltd. (.PDF)]
+
 
 ==== Intelligent Agents ====
 
