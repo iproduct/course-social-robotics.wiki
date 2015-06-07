@@ -83,7 +83,7 @@ Presentations from "Artificial Intelligence: A Modern Approach" by Stuart Russel
 
 # [http://en.wikipedia.org/wiki/FIPA FIPA page in Wikipedia (includes links to different FIPA-compliant implementation platforms)]
 
-# [http://en.wikipedia.org/wiki/FIPA Java Agent DEvelopment Framework (JADE) page in Wikipedia]
+# [http://en.wikipedia.org/wiki/Java_Agent_Development_Framework Java Agent DEvelopment Framework (JADE) page in Wikipedia]
 
 # [http://ismp.csie.ncku.edu.tw/professor/course2009/JADE.ppt Introduction of  Java Agent Development Environment (JADE) presentation by Po-Cheng Huang (.PPT)]
 
