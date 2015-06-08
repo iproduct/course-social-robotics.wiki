@@ -66,18 +66,26 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 # [http://www.arduino.cc/en/Main/Products Arduino boards, shields and kits]
 # [http://www.arduino.cc/en/Main/Software Download the Arduino Software opensource IDE]
 # [http://www.arduino.cc/en/Tutorial/HomePage Arduino Examples Page]
+
+------------------------------------------------------------------------------------------------------
+===== Arduino In Bulgarian =====
 # [http://playground.arduino.cc/Bulgarian/Nachalo Bulgarian Arduino tutorials, examples, blogs]
 # [http://www.robotev.com/downloads/download.php?f=zapoznanstvo_s_arduino_v2.pdf Книжка туториал "Запознанство с Ардуино"]
 # [http://www.robotev.com/downloads/download.php?f=arduino_knijka_za_programirane_v1.pdf Наръчник "Ардуино книжка за програмиране" Наръчник "Ардуино книжка за програмиране"]
 # [http://playground.arduino.cc/Bulgarian/Kombinirane Ардуино Игрище - примерни схеми и програми за използване на Ардуино в комбинация с различни софтуерни и хардуерни компоненти]
 
 ------------------------------------------------------------------------------------------------------
-
 # [http://www.haifux.org/lectures/258/gpio_spi_i2c_userspace.pdf GPIO, SPI and I2C from Userspace, the True Linux Way - presentation by Baruch Siach] 
 # [http://en.wikipedia.org/wiki/General-purpose_input/output General-purpose input/output (GPIO) in Wikipedia]
 # [http://en.wikipedia.org/wiki/I%C2%B2C I²C (Inter-Integrated Circuit) in Wikipedia]
 # [http://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus Serial Peripheral Interface (SPI) in Wikipedia]
 
+------------------------------------------------------------------------------------------------------
+
+===== Arduino Components =====
+
+# [https://www.olimex.com/ OLIMEX Bulgarian Open Hardware Developer homepage]
+# [http://www.robotev.com/ Robotev homepage]
 
 ==== Raspberry Pi™ 2 Model B - an IoT & Robotics Platform with Higher Computational Capabilities. Installing Raspbian. Integration of Different Hardware Modules - LCD, Ultarsound and Infrared Distance Sensors, Motor Drivers, Compass/Gyroscope/Accelerometer. Raspberry Pi - Arduino Integration. ====
 
