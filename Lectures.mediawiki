@@ -197,6 +197,8 @@ Presentations from "Artificial Intelligence: A Modern Approach" by Stuart Russel
 # [http://iproduct.org/pdf/IPT_SemanticWeb.pdf W3C Semantic Web Technologies - RDF and OWL presentation by Trayan Iliev, IPT – Intellectual Products & Technologies, 2007 (.PDF, in Bulgarian)]
 
 # [http://protege.stanford.edu/publications/ontology_development/ontology101.pdf Ontology Development 101: A Guide to Creating Your First Ontology by Natalya F. Noy and Deborah L. McGuinness, Stanford University, CA (.PDF)]
+
+# [http://protege.stanford.edu/ Protégé - a Java based Ontology development environment provided by Stanford University (supports OWL, RDF, RDFS W3C Semantic Web standards).]
 ------------------------------------------------------------------------------------------------------
 
 === Lecture 14 (Discussion) - Agent Perspectives ===
