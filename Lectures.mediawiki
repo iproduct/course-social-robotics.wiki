@@ -58,13 +58,6 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 
 ==== Raspberry Pi™ 2 Model B - an IoT & Robotics Platform with Higher Computational Capabilities. Installing Raspbian. Integration of Different Hardware Modules - LCD, Ultarsound and Infrared Distance Sensors, Motor Drivers, Compass/Gyroscope/Accelerometer. Raspberry Pi - Arduino Integration. ====
 
-# [http://iproduct.org/wp-content/uploads/2015/06/Iliev-IPT-Agents.pdf Intelligent Agents - Distinctive Features and Applications by Trayan Iliev (unpublished paper, .PDF), IPT – Intellectual Products & Technologies, 2006.]
-
-# [http://firstmonday.org/ojs/index.php/fm/article/view/514/435 Intelligent Software Agents on the Internet
-an inventory of currently offered functionality in the information society & a prediction of (near-)future developments by Björn Hermans (SHORT VERSION)]
-
-# [http://www.hermans.org/agents/ Intelligent Software Agents on the Internet
-an inventory of currently offered functionality in the information society & a prediction of (near-)future developments by Björn Hermans (FULL VERSION)]
 
 
 === Lecture 6 - Programming Multithreaded Applications in Java™ ===
@@ -87,7 +80,13 @@ an inventory of currently offered functionality in the information society & a p
 
 === Lecture 9 - Types of Agent Applications. Intelligent Agents and Future of Internet. Comparison with Search Engines. Proposal for Three Layer Structure of Internet ===
 
+# [http://iproduct.org/wp-content/uploads/2015/06/Iliev-IPT-Agents.pdf Intelligent Agents - Distinctive Features and Applications by Trayan Iliev (unpublished paper, .PDF), IPT – Intellectual Products & Technologies, 2006.]
 
+# [http://firstmonday.org/ojs/index.php/fm/article/view/514/435 Intelligent Software Agents on the Internet
+an inventory of currently offered functionality in the information society & a prediction of (near-)future developments by Björn Hermans (SHORT VERSION)]
+
+# [http://www.hermans.org/agents/ Intelligent Software Agents on the Internet
+an inventory of currently offered functionality in the information society & a prediction of (near-)future developments by Björn Hermans (FULL VERSION)]
 
 
 === Lecture 10 - Intelligent Agents - Interactions between Intelligent (Social) Agents. Game Theory ===
