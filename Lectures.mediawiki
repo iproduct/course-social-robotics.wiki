@@ -18,7 +18,11 @@
 
 # [http://iproduct.org/wp-content/uploads/2015/03/MASSR_1.pdf Intelligent Agents - presentation by Trayan Iliev, IPT, 2015 (.PDF, in Bulgarian).]
 
-# [http://iproduct.org/wp-content/uploads/2015/06/Iliev-IPT-Agents.pdf Intelligent Agents - Distinctive Features and Applications by Trayan Iliev (unpublished paper, .PDF), IPT – Intellectual Products & Technologies, 2006.]
+# [http://iproduct.org/wp-content/uploads/2015/06/Iliev-IPT-Agents.pdf Intelligent Agents - Distinctive Features and Applications by Trayan Iliev (unpublished paper, .PDF, full version), &copy; IPT – Intellectual Products & Technologies, 2006.]
+
+#[http://iproduct.org/wp-content/uploads/2015/06/Intelligent-Agents-Approach_Iliev_bg.pdf Подход на интелигентните агенти при моделиране на знания и системи (.PDF, in Bulgarian, short version)]
+
+
 
 ==== Intelligent Agents - Rational agents- AIMA. Different types of agent architectures - table-based, simple reflex, internal state, goal-driven, utility-driven. Agent environments - types and characteristics. Pseudo-code examples ====
 
