@@ -64,17 +64,24 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 
 ==== Raspberry Pi™ 2 Model B - an IoT & Robotics Platform with Higher Computational Capabilities. Installing Raspbian. Integration of Different Hardware Modules - LCD, Ultarsound and Infrared Distance Sensors, Motor Drivers, Compass/Gyroscope/Accelerometer. Raspberry Pi - Arduino Integration. ====
 
+# [http://pi4j.com/ The Pi4J project: Connecting Java to Raspberry Pi]
+# [http://pi4j.com/pins/model-2b-rev1.html Pin Numbering - Raspberry Pi 2 Model B]
+# [http://pi4j.com/example/control.html Simple GPIO Control using Pi4J]
+# [https://www.youtube.com/watch?v=qLo-0Tmmlrc Raspberry PI 2 B first time Setup (1/2 Hr Process to full GUI and WIFI) - YouTube video]
 # [https://www.raspberrypi.org/documentation/usage/  Raspberry Pi™: Basic examples to help you get started with some of the software available in Raspbian]
+# [https://www.raspberrypi.org/documentation/usage/gpio-plus-and-raspi2/README.md GPIO: Models A+, B+ and Raspberry Pi 2]
+# [https://www.youtube.com/watch?v=q_NvDTZIaS4 Raspberry Pi - How to use the GPIO RaspberryPi IV Beginners  - - YouTube video]
+# [https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/overview Adafruit's Raspberry Pi Lesson 4. GPIO Setup]
 # [http://elinux.org/RPi_Low-level_peripherals RPi Low-level peripherals]
 # [http://elinux.org/RPi_BCM2835_GPIOs RPi BCM2835 GPIOs functions]
 # [http://elinux.org/RPi_GPIO_Interface_Circuits RPi GPIO Interface Circuits]
 # [http://elinux.org/RPi_Serial_Connection RPi Serial Connection]
 # [http://elinux.org/RPi_SPI RPi SPI]
-# []
-
-
-
-
+# [https://projects.drogon.net/raspberry-pi/gpio-examples/ Gordons Projects - Projects, Fun and Games from Gordon @ Drogon]
+# [http://wiringpi.com/the-gpio-utility/ The GPIO utility from Gordon]
+# [http://wiringpi.com/pins/ Wiring Pi - GPIO Interface library for the Raspberry Pi: Pins from Gordon]
+# [http://quick2wire.com/articles/physical-python-part-1/ Physical Python – Part 1 - tutorial by Quick2Wire]
+# [http://quick2wire.com/pi-and-arduino-linked-via-i2c/ Raspberry Pi and Arduino linked via I2C - tutorial by Quick2Wire]
 
 === Lecture 6 - Programming Multithreaded Applications in Java™ ===
 
