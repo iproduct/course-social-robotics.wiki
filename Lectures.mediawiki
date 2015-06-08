@@ -63,7 +63,15 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 # [http://www.mindviewinc.com/TIJ4/CodeInstructions.html Thinking in Java - 4-th ed. source code from concurrency chapter by Bruce Eckel, MindView.com]
 
 
-=== Lecture 7 - Reactive programming. Actor Model for building reactive (event-driven, scalable, resilient and adaptive) applications. Akka toolkit for building massively concurrent, distributed, and robust event-driven applications. Actors – references, state, behavior, subordinate actors, supervision, interruption. One-For-One Strategy and All-For-One control strategies. Task delegation. Actor references, paths and addresses. Actor lifecycle - DeathWatch. Message passing and receiving – tell, ask, reply. Swapping dynamic behaviors - become and unbecome (State pattern). Message routers. Mailboxes. Finite state machines implementation using actors. Data persistence – processor, view, streams, channel, journal, snapshot store, event sourcing. ===
+=== Lecture 7 - Reactive programming. Actor Model for building reactive (event-driven, scalable, resilient and adaptive) applications. Akka toolkit for building massively concurrent, distributed, and robust event-driven applications. ===
+
+==== Actors – references, state, behavior, subordinate actors, supervision, interruption. One-For-One Strategy and All-For-One control strategies. Task delegation. Actor references, paths and addresses. Actor lifecycle - DeathWatch. Message passing and receiving – tell, ask, reply. Swapping dynamic behaviors - become and unbecome (State pattern). Message routers. Mailboxes. Finite state machines implementation using actors. Data persistence – processor, view, streams, channel, journal, snapshot store, event sourcing. ====
+
+# [http://www.slideshare.net/jboner/introducing-akka Introducing Akka - presentation by Jonas Bonér, Typesafe Inc.]
+
+# [https://github.com/iproduct/course-social-robotics/tree/master/akka.tutorial.first.java Akka Pi calculation example with added dynamic behaviors - become/unbecome.]
+
+
 
 
 
