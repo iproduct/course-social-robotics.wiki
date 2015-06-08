@@ -113,6 +113,7 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 # [http://wiringpi.com/pins/ Wiring Pi - GPIO Interface library for the Raspberry Pi: Pins from Gordon]
 # [http://quick2wire.com/articles/physical-python-part-1/ Physical Python – Part 1 - tutorial by Quick2Wire]
 # [http://quick2wire.com/pi-and-arduino-linked-via-i2c/ Raspberry Pi and Arduino linked via I2C - tutorial by Quick2Wire]
+# [http://www.raspberrypi-spy.co.uk/2014/11/enabling-the-i2c-interface-on-the-raspberry-pi/ Enabling The I2C Interface On The Raspberry Pi]
 # [http://usb4java.org/ usb4java: A Java library to access USB devices]
 ------------------------------------------------------------------------------------------------------
 
