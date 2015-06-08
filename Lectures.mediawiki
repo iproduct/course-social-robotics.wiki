@@ -66,7 +66,7 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 # [http://www.mindviewinc.com/TIJ4/CodeInstructions.html Thinking in Java - 4-th ed. source code from concurrency chapter by Bruce Eckel, MindView.com]
 
 
-=== Lectures 7 - 8 - Reactive programming. Actor Model for building reactive (event-driven, scalable, resilient and adaptive) applications. Akka toolkit for building massively concurrent, distributed, and robust event-driven applications. ===
+=== Lectures 7 - 8 - Reactive programming. Actor Model for building reactive (event-driven, scalable, resilient and adaptive) applications. Akka toolkit for building massively concurrent, distributed, and robust event-driven applications ===
 
 * Actors – references, state, behavior, subordinate actors, supervision, interruption. One-For-One Strategy and All-For-One control strategies. Task delegation. Actor references, paths and addresses. Actor lifecycle - DeathWatch. 
 * Message passing and receiving – tell, ask, reply.  Message routers. Mailboxes.
@@ -77,7 +77,7 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 # [https://github.com/iproduct/course-social-robotics/tree/master/akka.tutorial.first.java Akka Pi calculation example with added dynamic behaviors - become/unbecome.]
 
 
-=== Lectures 7 - 8 - Reactive programming. Actor Model for building reactive (event-driven, scalable, resilient and adaptive) applications. Akka toolkit for building massively concurrent, distributed, and robust event-driven applications. ===
+=== Lecture 9 - Types of Agent Applications. Intelligent Agents and Future of Internet. Comparison with Search Engines. Proposal for Three Layer Structure of Internet ===
 
 
 
