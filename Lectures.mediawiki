@@ -192,7 +192,7 @@ Presentations from "Artificial Intelligence: A Modern Approach" by Stuart Russel
 # [http://ismp.csie.ncku.edu.tw/professor/course2009/JADE.ppt Introduction of  Java Agent Development Environment (JADE) presentation by Po-Cheng Huang (.PPT)]
 ------------------------------------------------------------------------------------------------------
 
-=== Lecture 13 - Knowledge Representation Using Ontologies. W3C Semantic Web Project. Resource Description Framework (RDF). Web Ontology Language (OWL). Protege ===
+=== Lecture 13 - Knowledge Representation Using Ontologies. W3C Semantic Web Project. Resource Description Framework (RDF). Web Ontology Language (OWL). Protégé ===
 
 # [http://iproduct.org/pdf/IPT_SemanticWeb.pdf W3C Semantic Web Technologies - RDF and OWL presentation by Trayan Iliev, IPT – Intellectual Products & Technologies, 2007 (.PDF, in Bulgarian)]
 
