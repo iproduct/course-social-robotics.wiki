@@ -9,14 +9,17 @@
 # E3 2009: Project Natal Milo demo - [https://www.youtube.com/watch?v=CPIbGnBQcJY]
 # Microsoft demos the "brains" behind its new Kinect sensor: skeletal tracking - [https://www.youtube.com/watch?v=bdviGrPaQDQ]
 
-=== Lectures 2 - 4 - Intelligent Agents - Distinctive Features and Applications ===
+=== Lectures 2 - 4 – Intelligent Agents ===
+
+==== Stages and perspectives in development of agent technology. Distinctive Features and Applications ==== 
+* Distinctive Features: Autonomy, Intelligence, Learning/Adaptation, Reactivity, Pro-activity, Communication/Social Ability, Cooperativity, Mobility, Long-term Persistence, Personalization). 
+* Types of Agent Applications – Interface/Task/Information/Collaborative/Mobile/Reactive/Hterogenious/Social/Emotional Agents and Avatars.
 
 # [http://iproduct.org/wp-content/uploads/2015/03/MASSR_1.pdf Intelligent Agents - presentation by Trayan Iliev, IPT, 2015 (.PDF, in Bulgarian).]
 
 # [http://iproduct.org/wp-content/uploads/2015/06/Iliev-IPT-Agents.pdf Intelligent Agents - Distinctive Features and Applications by Trayan Iliev (unpublished paper, .PDF), IPT – Intellectual Products & Technologies, 2006.]
 
-
-==== Intelligent Agents ====
+==== Intelligent Agents - Rational agents- AIMA. Different types of agent architectures - table-based, simple reflex, internal state, goal-driven, utility-driven. Agent environments - types and characteristics. Pseudo-code examples ====
 
 # [http://www.cs.berkeley.edu/~russell/aima1e/chapter02.pdf Chapter 02: "Intelligent Agents" form "Artificial Intelligence: A Modern Approach" (AIMA) by Stuart Russell and Peter Norvig, 1-st ed.]
 
@@ -63,7 +66,7 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 # [http://www.mindviewinc.com/TIJ4/CodeInstructions.html Thinking in Java - 4-th ed. source code from concurrency chapter by Bruce Eckel, MindView.com]
 
 
-=== Lecture 7 - Reactive programming. Actor Model for building reactive (event-driven, scalable, resilient and adaptive) applications. Akka toolkit for building massively concurrent, distributed, and robust event-driven applications. ===
+=== Lectures 7 - 8 - Reactive programming. Actor Model for building reactive (event-driven, scalable, resilient and adaptive) applications. Akka toolkit for building massively concurrent, distributed, and robust event-driven applications. ===
 
 ==== Actors – references, state, behavior, subordinate actors, supervision, interruption. One-For-One Strategy and All-For-One control strategies. Task delegation. Actor references, paths and addresses. Actor lifecycle - DeathWatch. Message passing and receiving – tell, ask, reply. Swapping dynamic behaviors - become and unbecome (State pattern). Message routers. Mailboxes. Finite state machines implementation using actors. Data persistence – processor, view, streams, channel, journal, snapshot store, event sourcing. ====
 
@@ -72,6 +75,7 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 # [https://github.com/iproduct/course-social-robotics/tree/master/akka.tutorial.first.java Akka Pi calculation example with added dynamic behaviors - become/unbecome.]
 
 
+=== Lectures 7 - 8 - Reactive programming. Actor Model for building reactive (event-driven, scalable, resilient and adaptive) applications. Akka toolkit for building massively concurrent, distributed, and robust event-driven applications. ===
 
 
 
