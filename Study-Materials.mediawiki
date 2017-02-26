@@ -10,7 +10,7 @@
 # Microsoft demos the "brains" behind its new Kinect sensor: skeletal tracking - [https://www.youtube.com/watch?v=bdviGrPaQDQ]
 ------------------------------------------------------------------------------------------------------
 
-=== Lectures 2 - 4 – Intelligent Agents ===
+=== Lectures 2-3 – Intelligent Agents ===
 
 ==== Stages and perspectives in development of agent technology. Distinctive Features and Applications ==== 
 * Distinctive Features: Autonomy, Intelligence, Learning/Adaptation, Reactivity, Pro-activity, Communication/Social Ability, Cooperativity, Mobility, Long-term Persistence, Personalization). 
@@ -57,7 +57,7 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 ------------------------------------------------------------------------------------------------------
 
 
-=== Lecture 5 - Small Robots Platforms: Lego® Mindstorms® EV3, Raspberry Pi™, Arduino. ===
+=== Lectures 4-6 - Small Robots Platforms: Lego® Mindstorms® EV3, Raspberry Pi™, Arduino. ===
 
 ==== Programming Lego® robots in Java®: leJOS – Wifi configuration, using sensors, motors, tools. Accessing EV3 using SSH. Sample programs. ====
 # [http://www.lego.com/en-us/mindstorms Lego® Mindstorms® official webpage]
