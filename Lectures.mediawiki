@@ -3,7 +3,6 @@
 '''E-mail: t_iliev@ fmi.uni-sofia.bg'''
 
 {| class="wikitable"
-|+ '''Course Program - Topics and Materials'''
 |-
 ! No
 ! Topic
