@@ -29,7 +29,7 @@ Course '''Multi-Agent Systems & Social Robotics''' presents some of the above te
 
 === Main Objectives ===
 
-The main goals of the course are:
+The main objectives of the course are:
 
 # Presentation of latest development and technologies in the areas of ''Multi-Agent Systems (MAS)'', ''Internet of Things (IoT)'' and ''Social Robotics'':
 ## Three major robotics paradigms - ''deliberative'', ''behavioral'' and ''hybrid''
