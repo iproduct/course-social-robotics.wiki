@@ -1,5 +1,12 @@
 == Multi-Agent Systems & Social Robotics ==
 
+'''Instructor: Trayan Iliev'''<br>
+'''E-mail: t_iliev@ fmi.uni-sofia.bg'''
+
+IMPORTANT: All course participants should register with valid e-mail in [https://docs.google.com/spreadsheets/d/19GeIC_-UUHFlbn7di4me5CumnQSnHS4oRYYKDVgCBnk/edit?usp=sharing Shared document in GoogleDocs].
+
+'''[http://iproduct.org/wp-content/uploads/2017/02/Course_MSSR_2017.pdf Multi-Agent Systems & Social Robotics Course Program [.PDF]]'''
+
 [[http://iproduct.org/wp-content/uploads/2015/03/IMG_0330-300x225.jpg]]
 
 '''Internet of Things (IoT)''' and '''Social Robotics''' are regarded by many as the next major technological challenge – a wave of change comparable in effect to emergence of Internet itself.
