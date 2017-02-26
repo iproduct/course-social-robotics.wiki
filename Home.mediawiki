@@ -16,9 +16,9 @@ Course '''Multi-Agent Systems & Social Robotics''' presents some of the above te
 
 [http://www.bbc.co.uk/news/uk-england-beds-bucks-herts-16261057 Kaspar [1] ] developed by University of Hertfordshire is an example of social robot. He helps to children with autism disease to learn social behaviors using interactive games.
 
-=== Goals ===
+=== Course Objectives ===
 
-The main goals of this course are:
+The main goals of the course are:
 
 # Presentation of latest development and technologies in the areas of ''Multi-Agent Systems (MAS)'', ''Internet of Things (IoT)'' and ''Social Robotics'':
 ## Three major robotics paradigms - ''deliberative'', ''behavioral'' and ''hybrid''
