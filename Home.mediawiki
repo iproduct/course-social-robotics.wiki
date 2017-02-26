@@ -38,7 +38,7 @@ The main goals of this project are:
 === Used Technologies ===
 Two main robotics hardware platforms will be used during the project:
 * [http://www.lego.com/da-dk/mindstorms/?domainredir=mindstorms.lego.com Lego® Mindstorms®]
-* [http://www.raspberrypi.org/raspberry-pi-2-on-sale/ Raspberry Pi™ 2]
+* [http://www.raspberrypi.org/raspberry-pi-2-on-sale/ Raspberry Pi™ 2/3]
 
 However the course participants are free to use other embedded platforms as well. Particularly recommended are following platforms:
 * [http://www.arduino.cc/ Arduino]
