@@ -12,7 +12,7 @@
 |Представяне на курса, въведение в областта на „Интернет на нещата“ (Internet of Things – IoT), обслужващата и социална роботика (service and social robotics), умни домове (smart homes), автономни транспортни средства (autonomous vehicles), интелигентни материи (smart fabrics & wearable electronics), агрегация и обработка на сложни събития (Complex Event Processing - CEP) в облака (cloud computing). Многослойна референтна архитектура  на IoT. Platform as a Service (PaaS). Наблюдение и управление на IoT мрежи, устройства и роботи чрез вградени и мобилни уеб/ native интерфейси – application dashboards.
 
 Приложение на многоагентните системи с разпределен изкуствен интелект в кооперативната, социалната и домашната роботика и автоматизация. Обектно-ориентирано, актьор-ориентирано и агентно-ориентирно софтуерно инженерство. Реактивно програмиране (reactive programming) и actor model – Spring Reactor, RxJS, Akka. Отличителни характеристики на интелигентните агенти. Видове интелигентни агенти. Интелигентни агенти с хардуерна архитектура – роботика. Колаборативна и социална роботика. Платформи за изграждане на малки роботи и IoT устройства– запознаване с Raspberry Pi 2, Lego® Mindstorms EV3 и Arduino.  Правни и етични аспекти на роботиката и многоагентните технологии. Перспективи. 
-|* [http://iproduct.org/wp-content/uploads/2017/02/MMT_Hypermedia_REST.pdf Presentation 1: Multimedia, Hypermedia, REST [PDF,EN]]
+|* [https://www.slideshare.net/Trayan_Iliev/reactive-robotics-iot2017 Presentation 1: Reactive Robotics & IoT - Introduction [SlideShare,EN]]
 
 |-
 |3
