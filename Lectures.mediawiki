@@ -19,13 +19,16 @@
 |-
 |3
 |Рационални агенти – AIMA (Artificial Intelligence: Modern Approach) агенти. Структура на рационални агенти. Агенти базирани на таблица. Агенти с прости рефлекси. Агенти с вътрешно състояние. Агенти базирани на цели. Агенти базирани на полезност. Агентни среди – видове и свойства. Програмна реализация на агенти и агентни среди. Примери. 
-|* [http://iproduct.org/wp-content/uploads/2017/02/Design_Usability_LeanUX.pdf Presentation 2: Design. Usability. User Experience (UX). LeanUX [PDF,BG]]
+|* # [http://www.cs.berkeley.edu/~russell/aima1e/chapter02.pdf Chapter 02: "Intelligent Agents" form "Artificial Intelligence: A Modern Approach" (AIMA) by Stuart Russell and Peter Norvig, 1-st ed.]
 
+* [http://www.cs.berkeley.edu/~russell/slides/chapter02.pdf Chapter 02 (AIMA, 1-st ed.): "Intelligent Agents" - Stuart Russell's (Berkeley) course slides in pdf format] - PAGE (Perceptions, Actions, Goals, Environment) internal (glassbox) description of IAs, different types of environments and agent architectures.
+
+* [http://aima.eecs.berkeley.edu/slides-pdf/chapter02.pdf Chapter 02 (AIMA, 3-rd ed.): "Intelligent Agents" - Stuart Russell's (Berkeley) course slides in pdf format] - PEAS (Performance Measure, Environment, Actuators, Sensors) external (blackbox) description of IAs, different types of environments and agent architectures.
 
 |-
 |4
 |Изграждане на роботи с  Lego® Mindstorms. Програмиране на Lego® роботи. Java® програмиране на Lego® роботи с използване на LeJOS  – Wifi конфигуриране, разработка с LeJOS, билд файлове, използване на сензори, мотори, инструменти,  ssh достъп по EV3 блока, примерни програми и практически упражнения.
-|* [http://iproduct.org/wp-content/uploads/2017/02/JS_App_Development_2017.pdf Presentation 3: Introduction to JavaScript. Object-Oriented and Functional JavaScript. Inheritance. Design Patterns [PDF,EN]]
+|
 
 |-
 |5
