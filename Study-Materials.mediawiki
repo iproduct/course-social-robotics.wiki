@@ -96,6 +96,7 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 ==== Raspberry Pi™ 2 and 3 - an IoT & Robotics Platform with Higher Computational Capabilities / WiFi / Bluetooth Low Energy (BLE). Installing Raspbian. Integration of Different Hardware Modules - LCD, Ultarsound and Infrared Distance Sensors, Motor Drivers, Compass/Gyroscope/Accelerometer. Raspberry Pi - Arduino Integration. ====
 
 # [https://github.com/nebrius/raspi-io/wiki/Pin-Information Raspberry Pi GPIO Pin Information [all_models] ]
+# [http://wiringpi.com/pins/ Wiring Pi - Raspberry Pi GPIO Pins]
 # [http://pi4j.com/ The Pi4J project: Connecting Java to Raspberry Pi]
 # [http://pi4j.com/pins/model-2b-rev1.html Pin Numbering - Raspberry Pi 2 Model B], [http://pi.gadgetoid.com/pinout Diagram with Broadcom pin numbers]
 # [http://pi4j.com/example/control.html Simple GPIO Control using Pi4J]
@@ -111,7 +112,6 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 # [http://elinux.org/RPi_SPI RPi SPI]
 # [https://projects.drogon.net/raspberry-pi/gpio-examples/ Gordons Projects - Projects, Fun and Games from Gordon @ Drogon]
 # [http://wiringpi.com/the-gpio-utility/ The GPIO utility from Gordon]
-# [http://wiringpi.com/pins/ Wiring Pi - GPIO Interface library for the Raspberry Pi: Pins from Gordon]
 # [http://quick2wire.com/articles/physical-python-part-1/ Physical Python – Part 1 - tutorial by Quick2Wire]
 # [http://quick2wire.com/pi-and-arduino-linked-via-i2c/ Raspberry Pi and Arduino linked via I2C - tutorial by Quick2Wire]
 # [http://www.raspberrypi-spy.co.uk/2014/11/enabling-the-i2c-interface-on-the-raspberry-pi/ Enabling The I2C Interface On The Raspberry Pi]
