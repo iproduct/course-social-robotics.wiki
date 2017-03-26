@@ -41,7 +41,7 @@
 * [http://elinux.org/RPi_GPIO_Interface_Circuits RPi GPIO Interface Circuits]
 * [http://elinux.org/RPi_Serial_Connection RPi Serial Connection]
 * [http://elinux.org/RPi_SPI RPi SPI]
-* [http://en.wikibooks.org/wiki/Serial_Programming Serial Programming WikiBook (incl. serial programming in Java)]
+* [http://en.wikibooks.org/wiki/Serial_Programming Serial Programming (incl. Java)]
 |-
 |6
 |Хардуерна и софтуерна платформа с отворен код  Arduino – хардуер, сензори и ефектори, комуникационни протоколи, езици за програмиране, среди за разработка Arduino IDE / Eclipse (C++).
