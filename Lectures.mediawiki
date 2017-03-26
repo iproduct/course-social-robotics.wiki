@@ -38,9 +38,9 @@
 * [https://github.com/nebrius/raspi-io/wiki/Pin-Information Raspberry Pi GPIO Pin Information]
 * [http://en.wikipedia.org/wiki/I%C2%B2C Inter-Integrated Circuit (I²C) Wiki]
 * [http://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus Serial Peripheral Interface (SPI) Wiki]
-* [https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/overview Raspberry Pi GPIO Setup]
-* [http://elinux.org/RPi_GPIO_Interface_Circuits RPi GPIO Interface Circuits]
-* [http://elinux.org/RPi_Serial_Connection RPi Serial Connection]
+* [https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/overview RPi GPIO Setup]
+* [http://elinux.org/RPi_GPIO_Interface_Circuits RPi GPIO Circuits]
+* [http://elinux.org/RPi_Serial_Connection RPi Serial]
 * [http://elinux.org/RPi_SPI RPi SPI]
 * [http://en.wikibooks.org/wiki/Serial_Programming Serial Programming (incl. Java)]
 |-
