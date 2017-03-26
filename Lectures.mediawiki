@@ -32,7 +32,14 @@
 |5
 |Програмиране на Raspberry Pi 2/3 роботи и IoT устройства с използване на Java библиотеката Pi4J. Управление на сензори и актуатори през GPIO  интерфейс – основни протоколи за комуникация: Serial, I2C, SPI.
 |
-
+# [https://github.com/nebrius/raspi-io/wiki/Pin-Information Raspberry Pi GPIO Pin Information [all_models] ]
+# [http://wiringpi.com/pins/ Wiring Pi - Raspberry Pi GPIO Pins]
+# [http://pi4j.com/ The Pi4J project: Connecting Java to Raspberry Pi]
+# [https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/overview Adafruit's Raspberry Pi Lesson 4. GPIO Setup]
+# [http://wiringpi.com/the-gpio-utility/ The GPIO utility from Gordon]
+# [http://elinux.org/RPi_GPIO_Interface_Circuits RPi GPIO Interface Circuits]
+# [http://elinux.org/RPi_Serial_Connection RPi Serial Connection]
+# [http://elinux.org/RPi_SPI RPi SPI]
 |-
 |6
 |Хардуерна и софтуерна платформа с отворен код  Arduino – хардуер, сензори и ефектори, комуникационни протоколи, езици за програмиране, среди за разработка Arduino IDE / Eclipse (C++).
