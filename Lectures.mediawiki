@@ -26,7 +26,9 @@
 |4
 |Изграждане на роботи с  Lego® Mindstorms. Програмиране на Lego® роботи. Java® програмиране на Lego® роботи с използване на LeJOS  – Wifi конфигуриране, разработка с LeJOS, билд файлове, използване на сензори, мотори, инструменти,  ssh достъп по EV3 блока, примерни програми и практически упражнения.
 |
-
+* [http://sourceforge.net/p/lejos/wiki/Home/ LeJOS – Java for Lego® Mindstorms® EV3 Wiki]
+* [http://lejos.sourceforge.net/tools/eclipse/plugin/ev3 leJOS EV3 Eclipse plugin download page] + [http://sourceforge.net/p/lejos/wiki/Installing%20the%20Eclipse%20plugin/ Plugin installation tutorial (from menu Help / “Install New Software…”).]
+* [https://github.com/iproduct/course-social-robotics IPT LeJaRo Demos - Motor and Audio Demos]
 |-
 |5
 |Програмиране на Raspberry Pi 2/3 роботи и IoT устройства с използване на Java библиотеката Pi4J. Управление на сензори и актуатори през GPIO  интерфейс – основни протоколи за комуникация: Serial, I2C, SPI.
