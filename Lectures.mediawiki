@@ -39,7 +39,6 @@
 * [http://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus Serial Peripheral Interface (SPI) in Wikipedia]
 * [https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/overview Raspberry Pi GPIO Setup]
 * [http://elinux.org/RPi_GPIO_Interface_Circuits RPi GPIO Interface Circuits]
-* [http://wiringpi.com/the-gpio-utility/ The GPIO utility from Gordon]
 * [http://elinux.org/RPi_Serial_Connection RPi Serial Connection]
 * [http://elinux.org/RPi_SPI RPi SPI]
 * [http://en.wikibooks.org/wiki/Serial_Programming Serial Programming WikiBook (including serial programming in Java)]
