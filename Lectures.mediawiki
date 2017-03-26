@@ -33,17 +33,16 @@
 |Програмиране на Raspberry Pi 2/3 роботи и IoT устройства с използване на Java библиотеката Pi4J. Управление на сензори и актуатори през GPIO  интерфейс – основни протоколи за комуникация: Serial, I2C, SPI.
 |
 * [http://pi4j.com/ The Pi4J project: Connecting Java to Raspberry Pi]
-* [http://www.haifux.org/lectures/258/gpio_spi_i2c_userspace.pdf GPIO, SPI and I2C from Userspace, the True Linux Way - presentation by Baruch Siach] 
-* [https://github.com/nebrius/raspi-io/wiki/Pin-Information Raspberry Pi GPIO Pin Information [all_models] ]
+* [http://www.haifux.org/lectures/258/gpio_spi_i2c_userspace.pdf GPIO, SPI and I2C the True Linux Way] 
+* [https://github.com/nebrius/raspi-io/wiki/Pin-Information Raspberry Pi GPIO Pin Information]
 * [http://en.wikipedia.org/wiki/I%C2%B2C I²C (Inter-Integrated Circuit) in Wikipedia]
 * [http://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus Serial Peripheral Interface (SPI) in Wikipedia]
-* [https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/overview Adafruit's Raspberry Pi Lesson 4. GPIO Setup]
+* [https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/overview Raspberry Pi GPIO Setup]
 * [http://elinux.org/RPi_GPIO_Interface_Circuits RPi GPIO Interface Circuits]
 * [http://wiringpi.com/the-gpio-utility/ The GPIO utility from Gordon]
 * [http://elinux.org/RPi_Serial_Connection RPi Serial Connection]
 * [http://elinux.org/RPi_SPI RPi SPI]
 * [http://en.wikibooks.org/wiki/Serial_Programming Serial Programming WikiBook (including serial programming in Java)]
-
 |-
 |6
 |Хардуерна и софтуерна платформа с отворен код  Arduino – хардуер, сензори и ефектори, комуникационни протоколи, езици за програмиране, среди за разработка Arduino IDE / Eclipse (C++).
