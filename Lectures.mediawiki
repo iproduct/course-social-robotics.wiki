@@ -47,7 +47,11 @@
 |6
 |Хардуерна и софтуерна платформа с отворен код  Arduino – хардуер, сензори и ефектори, комуникационни протоколи, езици за програмиране, среди за разработка Arduino IDE / Eclipse (C++).
 |
-
+# [http://www.arduino.cc/en/Tutorial/HomePage Arduino Examples Page]
+# [http://playground.arduino.cc/Bulgarian/Nachalo Bulgarian Arduino tutorials, examples, blogs]
+# [http://www.robotev.com/downloads/download.php?f=zapoznanstvo_s_arduino_v2.pdf Книжка туториал "Запознанство с Ардуино"]
+# [http://www.robotev.com/downloads/download.php?f=arduino_knijka_za_programirane_v1.pdf Наръчник "Ардуино книжка за програмиране" Наръчник "Ардуино книжка за програмиране"]
+# [http://playground.arduino.cc/Bulgarian/Kombinirane Ардуино Игрище - примерни схеми и програми за използване на Ардуино в комбинация с различни софтуерни и хардуерни компоненти]
 |-
 |7
 |Интернет на нещата (IoT) - практически проекти с ESP 8266 WiFi  SOC (System-On-Chip) модули с интегриран TCP/IP стек от протоколи. IoT архитектури и протоколи за комуникация (MQTT, CoAP, AMQP) и конфигуриране на устройства (OMA-DM, LWM2M). 
