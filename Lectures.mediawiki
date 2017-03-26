@@ -12,37 +12,37 @@
 |Представяне на курса, въведение в областта на „Интернет на нещата“ (Internet of Things – IoT), обслужващата и социална роботика (service and social robotics), умни домове (smart homes), автономни транспортни средства (autonomous vehicles), интелигентни материи (smart fabrics & wearable electronics), агрегация и обработка на сложни събития (Complex Event Processing - CEP) в облака (cloud computing). Многослойна референтна архитектура  на IoT. Platform as a Service (PaaS). Наблюдение и управление на IoT мрежи, устройства и роботи чрез вградени и мобилни уеб/ native интерфейси – application dashboards.
 
 Приложение на многоагентните системи с разпределен изкуствен интелект в кооперативната, социалната и домашната роботика и автоматизация. Обектно-ориентирано, актьор-ориентирано и агентно-ориентирно софтуерно инженерство. Реактивно програмиране (reactive programming) и actor model – Spring Reactor, RxJS, Akka. Отличителни характеристики на интелигентните агенти. Видове интелигентни агенти. Интелигентни агенти с хардуерна архитектура – роботика. Колаборативна и социална роботика. Платформи за изграждане на малки роботи и IoT устройства– запознаване с Raspberry Pi 2, Lego® Mindstorms EV3 и Arduino.  Правни и етични аспекти на роботиката и многоагентните технологии. Перспективи. 
-|* [https://www.slideshare.net/Trayan_Iliev/reactive-robotics-iot2017 Presentation 1: Reactive Robotics & IoT - Introduction [SlideShare,EN]]
-* [https://www.slideshare.net/Trayan_Iliev/iptpi-and-le-jar-meet-the-real-world-iliev2015 Hackathon: IPTPI and LeJaRo Meet The Real World [SlideShare,EN]]
-* [http://iproduct.org/wp-content/uploads/2017/02/MASSR_Lecture_02.pdf Presentation 2: Intelligent Agents & Multi-Agent Systems (MAS) [SlideShare,BG]]
+|# [https://www.slideshare.net/Trayan_Iliev/reactive-robotics-iot2017 Presentation 1: Reactive Robotics & IoT - Introduction [SlideShare,EN]]
+# [https://www.slideshare.net/Trayan_Iliev/iptpi-and-le-jar-meet-the-real-world-iliev2015 Hackathon: IPTPI and LeJaRo Meet The Real World [SlideShare,EN]]
+# [http://iproduct.org/wp-content/uploads/2017/02/MASSR_Lecture_02.pdf Presentation 2: Intelligent Agents & Multi-Agent Systems (MAS) [SlideShare,BG]]
 
 |-
 |3
 |Рационални агенти – AIMA (Artificial Intelligence: Modern Approach) агенти. Структура на рационални агенти. Агенти базирани на таблица. Агенти с прости рефлекси. Агенти с вътрешно състояние. Агенти базирани на цели. Агенти базирани на полезност. Агентни среди – видове и свойства. Програмна реализация на агенти и агентни среди. Примери. 
-|* [http://www.cs.berkeley.edu/~russell/aima1e/chapter02.pdf Chapter 02: "Intelligent Agents" form "Artificial Intelligence: A Modern Approach" (AIMA) by Stuart Russell and Peter Norvig, 1-st ed.]
-* [http://www.cs.berkeley.edu/~russell/slides/chapter02.pdf Chapter 02 (AIMA, 1-st ed.): "Intelligent Agents" - Stuart Russell's (Berkeley) course slides in pdf format]
-* [http://aima.eecs.berkeley.edu/slides-pdf/chapter02.pdf Chapter 02 (AIMA, 3-rd ed.): "Intelligent Agents" - Stuart Russell's (Berkeley) course slides in pdf format]
+|# [http://www.cs.berkeley.edu/~russell/aima1e/chapter02.pdf Chapter 02: "Intelligent Agents" form "Artificial Intelligence: A Modern Approach" (AIMA) by Stuart Russell and Peter Norvig, 1-st ed.]
+# [http://www.cs.berkeley.edu/~russell/slides/chapter02.pdf Chapter 02 (AIMA, 1-st ed.): "Intelligent Agents" - Stuart Russell's (Berkeley) course slides in pdf format]
+# [http://aima.eecs.berkeley.edu/slides-pdf/chapter02.pdf Chapter 02 (AIMA, 3-rd ed.): "Intelligent Agents" - Stuart Russell's (Berkeley) course slides in pdf format]
 |-
 |4
 |Изграждане на роботи с  Lego® Mindstorms. Програмиране на Lego® роботи. Java® програмиране на Lego® роботи с използване на LeJOS  – Wifi конфигуриране, разработка с LeJOS, билд файлове, използване на сензори, мотори, инструменти,  ssh достъп по EV3 блока, примерни програми и практически упражнения.
 |
-* [http://sourceforge.net/p/lejos/wiki/Home/ LeJOS – Java for Lego® Mindstorms® EV3 Wiki]
-* [https://github.com/iproduct/course-social-robotics IPT LeJaRo Demos - Motor and Audio Demos]
+# [http://sourceforge.net/p/lejos/wiki/Home/ LeJOS – Java for Lego® Mindstorms® EV3 Wiki]
+# [https://github.com/iproduct/course-social-robotics IPT LeJaRo Demos - Motor and Audio Demos]
 |-
 |5
 |Програмиране на Raspberry Pi 2/3 роботи и IoT устройства с използване на Java библиотеката Pi4J. Управление на сензори и актуатори през GPIO  интерфейс – основни протоколи за комуникация: Serial, I2C, SPI.
 |
-* [http://pi4j.com/ The Pi4J project: Connecting Java to Raspberry Pi]
-* [https://nodered.org/docs/hardware/raspberrypi Using Node-Red]
-* [http://www.haifux.org/lectures/258/gpio_spi_i2c_userspace.pdf GPIO, SPI and I2C] 
-* [https://github.com/nebrius/raspi-io/wiki/Pin-Information Raspberry Pi GPIO Pin Information]
-* [http://en.wikipedia.org/wiki/I%C2%B2C Inter-Integrated Circuit (I²C) Wiki]
-* [http://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus Serial Peripheral Interface (SPI) Wiki]
-* [https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/overview RPi GPIO Setup]
-* [http://elinux.org/RPi_GPIO_Interface_Circuits RPi GPIO Circuits]
-* [http://elinux.org/RPi_Serial_Connection RPi Serial]
-* [http://elinux.org/RPi_SPI RPi SPI]
-* [http://en.wikibooks.org/wiki/Serial_Programming Serial Programming (incl. Java)]
+# [http://pi4j.com/ The Pi4J project: Connecting Java to Raspberry Pi]
+# [https://nodered.org/docs/hardware/raspberrypi Using Node-Red]
+# [http://www.haifux.org/lectures/258/gpio_spi_i2c_userspace.pdf GPIO, SPI and I2C] 
+# [https://github.com/nebrius/raspi-io/wiki/Pin-Information Raspberry Pi GPIO Pin Information]
+# [http://en.wikipedia.org/wiki/I%C2%B2C Inter-Integrated Circuit (I²C) Wiki]
+# [http://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus Serial Peripheral Interface (SPI) Wiki]
+# [https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/overview RPi GPIO Setup]
+# [http://elinux.org/RPi_GPIO_Interface_Circuits RPi GPIO Circuits]
+# [http://elinux.org/RPi_Serial_Connection RPi Serial]
+# [http://elinux.org/RPi_SPI RPi SPI]
+# [http://en.wikibooks.org/wiki/Serial_Programming Serial Programming (incl. Java)]
 |-
 |6
 |Хардуерна и софтуерна платформа с отворен код  Arduino – хардуер, сензори и ефектори, комуникационни протоколи, езици за програмиране, среди за разработка Arduino IDE / Eclipse (C++).
