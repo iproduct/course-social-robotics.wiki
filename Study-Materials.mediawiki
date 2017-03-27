@@ -61,6 +61,8 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 
 ==== Electronics basics - soldering, equipment, components, principles ====
 # [https://learn.sparkfun.com/tutorials/how-to-solder-through-hole-soldering How to Solder: Through-Hole Soldering]
+# [https://learn.sparkfun.com/tutorials/serial-communication Serial Communication]
+# [https://learn.sparkfun.com/tutorials/serial-basic-hookup-guide Serial Basic Hookup Guide]
 
 ==== Programming Lego® robots in Java®: leJOS – Wifi configuration, using sensors, motors, tools. Accessing EV3 using SSH. Sample programs. ====
 # [http://www.lego.com/en-us/mindstorms Lego® Mindstorms® official webpage]
@@ -77,6 +79,7 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 # [http://www.arduino.cc/en/Main/Products Arduino boards, shields and kits]
 # [http://www.arduino.cc/en/Main/Software Download the Arduino Software opensource IDE]
 # [http://www.arduino.cc/en/Tutorial/HomePage Arduino Examples Page]
+# [https://learn.sparkfun.com/tutorials/how-to-install-an-attiny-bootloader-with-virtual-usb How to Install an ATtiny Bootloader With Virtual USB]
 
 ===== Arduino In Bulgarian =====
 # [http://playground.arduino.cc/Bulgarian/Nachalo Bulgarian Arduino tutorials, examples, blogs]
