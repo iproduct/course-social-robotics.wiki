@@ -61,6 +61,7 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 
 ==== Electronics basics - soldering, equipment, components, principles ====
 # [https://learn.sparkfun.com/tutorials/how-to-solder-through-hole-soldering How to Solder: Through-Hole Soldering]
+# [https://learn.sparkfun.com/tutorials/analog-to-digital-conversion Analog to Digital Conversion]
 # [https://learn.sparkfun.com/tutorials/serial-communication Serial Communication]
 # [https://learn.sparkfun.com/tutorials/serial-basic-hookup-guide Serial Basic Hookup Guide]
 
@@ -92,7 +93,10 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 # [http://en.wikibooks.org/wiki/Serial_Programming Serial Programming WikiBook (including serial programming in Java)]
 # [http://en.wikipedia.org/wiki/General-purpose_input/output General-purpose input/output (GPIO) in Wikipedia]
 # [http://en.wikipedia.org/wiki/I%C2%B2C I²C (Inter-Integrated Circuit) in Wikipedia]
+# [https://learn.sparkfun.com/tutorials/i2c I2C]
 # [http://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus Serial Peripheral Interface (SPI) in Wikipedia]
+# [https://learn.sparkfun.com/tutorials/serial-peripheral-interface-spi Serial Peripheral Interface (SPI)]
+# [https://www.dorkbotpdx.org/blog/paul/better_spi_bus_design_in_3_steps Better SPI Bus Design in 3 Steps]
 
 ===== Arduino Components =====
 # [https://www.olimex.com/ OLIMEX - Bulgarian open hardware Arduino/robotic components development company homepage]
