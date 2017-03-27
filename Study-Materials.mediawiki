@@ -59,6 +59,9 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 
 === Lectures 4-6 - Small Robots Platforms: Lego® Mindstorms® EV3, Raspberry Pi™, Arduino. ===
 
+==== Electronics basics - soldering, equipment, components, principles ====
+# [https://learn.sparkfun.com/tutorials/how-to-solder-through-hole-soldering How to Solder: Through-Hole Soldering]
+
 ==== Programming Lego® robots in Java®: leJOS – Wifi configuration, using sensors, motors, tools. Accessing EV3 using SSH. Sample programs. ====
 # [http://www.lego.com/en-us/mindstorms Lego® Mindstorms® official webpage]
 # [http://www.lego.com/en-us/mindstorms/downloads/download-software EV3 SOFTWARE DOWNLOAD (PC)]
