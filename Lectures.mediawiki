@@ -67,10 +67,12 @@
 |9
 |Разработка на уеб интерфейси за управление на IoT устройства с JavaScript библиотеките Angular 2, TypeScript, Material Design. Angular CLI. Ionic 2 платформа за разработка на native мобилни приложения с Angular  2 и TypeScript.
 |* [http://iproduct.org/wp-content/uploads/2017/04/Angular2_TypeScript_Iliev_2016_02.pdf Presentation 1: Introduction to Single Page Applications (SPA) Development Using Angular and TypeScript]
-
 * [http://iproduct.org/wp-content/uploads/2017/04/Angular2_TypeScript_Iliev_2016_03.pdf Presentation 2: Angular Components – Displaying Data, Handling User Input, Forms and Validation. Services and DI]
-
 * [http://iproduct.org/wp-content/uploads/2017/04/Angular2_TypeScript_Iliev_2016_05.pdf Presentation 3: Routing and Navigation in Angular Single Page Apps]
+* [https://github.com/iproduct/course-social-robotics/tree/master/ng-cocktail-machine Project: ng-cocktail-machine]
+* [https://github.com/iproduct/course-social-robotics/tree/master/iptpi-demo Project: IPTPI Demo] - see: [https://github.com/iproduct/course-social-robotics/tree/master/iptpi-demo/src/main/webapp webapp] folder
+
+
 
 |-
 |10
