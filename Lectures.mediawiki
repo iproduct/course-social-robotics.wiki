@@ -82,10 +82,9 @@
 
 |-
 |11
-|Компютърно зрение и разпознаване на обекти - запознаване с библиотеките OpenCV и BoofCV. Практически примери.
-|* [https://www.slideshare.net/gene7299/akka-actor-presentation Presentation 1: Akka Actor presentation]
-* [https://www.slideshare.net/jboner/introducing-akka Presentation 2: Introducing Akka]
-* [https://github.com/iproduct/course-social-robotics/tree/master/calculate-pi Project: calculate-pi]
+|Компютърно зрение и разпознаване на обекти - запознаване с библиотеката OpenCV.
+|* [https://www.raspberrypi.org/learning/getting-started-with-picamera Getting started with picamera]
+* [https://www.slideshare.net/luigidr/introduction-to-opencv-54158166 Presentation: Introduction to OpenCV 3.x (with Java)]
 
 |-
 |12
@@ -96,18 +95,18 @@
 * [https://www.dis.uniroma1.it/~degiacom/didattica/dottorato-stavros-vassos/AI&Games-Lecture2-part1.pdf Presentation 2 - Part 1: Introduction to AI STRIPS Planning - STRIPS ]
 * [https://www.dis.uniroma1.it/~degiacom/didattica/dottorato-stavros-vassos/AI&Games-Lecture2-part2.pdf Presentation 2 - Part 2: Introduction to AI STRIPS Planning - STRIPS]
 * [http://www.primaryobjects.com/2015/11/06/artificial-intelligence-planning-with-strips-a-gentle-introduction Artificial Intelligence Planning with STRIPS, A Gentle Introduction]
-* [http://aispace.org/planning STRIPS Planning Demo Applet]
 * [https://github.com/iproduct/course-social-robotics/tree/master/planning Project: planning]
+* [http://aispace.org/planning STRIPS Planning Demo Applet]
 
 |-
 |13
 |Самообучение и адаптивно поведение при интелигентни агенти. Проектиране на самообучаващи се системи. Индуктивно логическо самообучение - представяне на хипотези, научаването на понятие като търсене в пространство на хипотезите, пространство на версиите (version space), inductive bias. Използване на дърво на решенията (decision tree). Използване на невронни мрежи (neural networks).
-|
+| -
 
 |-
 |14
 |FIPA стандарти на за изграждане на многоагентни системи. Belief–Desire–Intention (BDI) модел на човешките практически разсъждения и езици за комуникация между интелигентни агенти (Agent Communication Languages – ACLs). Представяне на знания с помощта на онтологии и W3C стандарти за изграждане на Семантична Мрежа (Semantic Web): Resource Description Framework (RDF) и Web Ontology Language (OWL). Практическа реализация на онтология с Protege. Достъп до онтологията с Java - Apache Jena Ontology API.
-|
+| -
 
 |-
 |15
