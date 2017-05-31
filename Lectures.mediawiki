@@ -85,6 +85,7 @@
 |Компютърно зрение и разпознаване на обекти - запознаване с библиотеката OpenCV.
 |* [https://www.raspberrypi.org/learning/getting-started-with-picamera Getting started with picamera]
 * [https://www.slideshare.net/luigidr/introduction-to-opencv-54158166 Presentation: Introduction to OpenCV 3.x (with Java)]
+*[https://media.readthedocs.org/pdf/opencv-java-tutorials/latest/opencv-java-tutorials.pdf OpenCV Java Tutorials Documentation]
 
 |-
 |12
