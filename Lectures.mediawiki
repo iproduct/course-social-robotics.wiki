@@ -14,7 +14,7 @@
 Приложение на многоагентните системи с разпределен изкуствен интелект в кооперативната, социалната и домашната роботика и автоматизация. Обектно-ориентирано, актьор-ориентирано и агентно-ориентирно софтуерно инженерство. Реактивно програмиране (reactive programming) и actor model – Spring Reactor, RxJS, Akka. Отличителни характеристики на интелигентните агенти. Видове интелигентни агенти. Интелигентни агенти с хардуерна архитектура – роботика. Колаборативна и социална роботика. Платформи за изграждане на малки роботи и IoT устройства– запознаване с Raspberry Pi 2, Lego® Mindstorms EV3 и Arduino.  Правни и етични аспекти на роботиката и многоагентните технологии. Перспективи. 
 |* [https://www.slideshare.net/Trayan_Iliev/reactive-robotics-iot2017 Presentation 1: Reactive Robotics & IoT - Introduction [SlideShare,EN]]
 * [https://www.slideshare.net/Trayan_Iliev/iptpi-and-le-jar-meet-the-real-world-iliev2015 Hackathon: IPTPI and LeJaRo Meet The Real World [SlideShare,EN]]
-* [http://iproduct.org/wp-content/uploads/2017/02/MASSR_Lecture_02.pdf Presentation 2: Intelligent Agents & Multi-Agent Systems (MAS) [SlideShare,BG]]
+* [http://iproduct.org/wp-content/uploads/2017/02/MASSR_Lecture_02.pdf Presentation 2: Intelligent Agents & Multi-Agent Systems (MAS) [BG]]
 
 |-
 |3
@@ -83,12 +83,21 @@
 |-
 |11
 |Компютърно зрение и разпознаване на обекти - запознаване с библиотеките OpenCV и BoofCV. Практически примери.
-|
+|* [https://www.slideshare.net/gene7299/akka-actor-presentation Presentation 1: Akka Actor presentation]
+* [https://www.slideshare.net/jboner/introducing-akka Presentation 2: Introducing Akka]
+* [https://github.com/iproduct/course-social-robotics/tree/master/calculate-pi Project: calculate-pi]
 
 |-
 |12
 |Планиране на действия и манипулиране на обекти - декомпозиция на проблема и алгоритми за планиране и извод. Представяне на състоянията целите и действията. Търсене на път в пространство на състоянията - forward и backward chaining. Евристично търсене. Граф на планиране (planning graph). Използване на съждителна логика. STRIPS (Stanford Research Institute Problem Solver) планиране. Практическа реализация на езика Java.
-|
+|* [http://iproduct.org/wp-content/uploads/2017/02/MASSR_Lecture_02.pdf Presentation 1: Intelligent Agents & Multi-Agent Systems (MAS) [BG]]
+* [https://www.dis.uniroma1.it/~degiacom/didattica/dottorato-stavros-vassos/AI&Games-Lecture1-part1.pdf Presentation 2 - Part 1: Introduction to AI STRIPS Planning - Reactive Behaviors]
+* [https://www.dis.uniroma1.it/~degiacom/didattica/dottorato-stavros-vassos/AI&Games-Lecture1-part2.pdf Presentation 2 - Part 2: Introduction to AI STRIPS Planning - Reactive Behaviors]
+* [https://www.dis.uniroma1.it/~degiacom/didattica/dottorato-stavros-vassos/AI&Games-Lecture2-part1.pdf Presentation 2 - Part 1: Introduction to AI STRIPS Planning - STRIPS ]
+* [https://www.dis.uniroma1.it/~degiacom/didattica/dottorato-stavros-vassos/AI&Games-Lecture2-part2.pdf Presentation 2 - Part 2: Introduction to AI STRIPS Planning - STRIPS]
+* [http://www.primaryobjects.com/2015/11/06/artificial-intelligence-planning-with-strips-a-gentle-introduction Artificial Intelligence Planning with STRIPS, A Gentle Introduction]
+* [http://aispace.org/planning: STRIPS Planning Demo Applet]
+* [https://github.com/iproduct/course-social-robotics/tree/master/planning Project: planning]
 
 |-
 |13
