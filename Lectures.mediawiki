@@ -97,6 +97,7 @@
 * [https://www.dis.uniroma1.it/~degiacom/didattica/dottorato-stavros-vassos/AI&Games-Lecture1-part2.pdf Presentation 2 - Part 2: Introduction to AI STRIPS Planning - Reactive Behaviors]
 * [https://www.dis.uniroma1.it/~degiacom/didattica/dottorato-stavros-vassos/AI&Games-Lecture2-part1.pdf Presentation 2 - Part 1: Introduction to AI STRIPS Planning - STRIPS ]
 * [https://www.dis.uniroma1.it/~degiacom/didattica/dottorato-stavros-vassos/AI&Games-Lecture2-part2.pdf Presentation 2 - Part 2: Introduction to AI STRIPS Planning - STRIPS]
+* [https://www.dis.uniroma1.it/~degiacom/didattica/dottorato-stavros-vassos/AI&Games-Lecture3-part1.pdf Presentation 3: Introduction to AI STRIPS Planning - PDDL]
 * [http://www.primaryobjects.com/2015/11/06/artificial-intelligence-planning-with-strips-a-gentle-introduction Artificial Intelligence Planning with STRIPS, A Gentle Introduction]
 * [https://github.com/iproduct/course-social-robotics/tree/master/planning Project: planning]
 * [http://aispace.org/planning STRIPS Planning Demo Applet]
