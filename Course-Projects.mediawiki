@@ -28,11 +28,11 @@ Their goals of the course projects are:
 # Description of functional and non-functional project requirements (e.g. as Use Cases or User Stories).
 # Description of used technologies, hardware component, and software libraries with references to sources, including PEAS (Performance measure, Environment, Actuators, Sensors) description.
 # Description of non-trivial aspects of architecture and implementation of the system, as well as inter-component interaction in order to fulfill the specified system requirements.
-5. Description of architecturally significant interfaces and interaction protocols.
-6. Description of system installation and configuration.
-7. User manual - how to use the system, user interface interaction description.
-8. Conclusion - resolved/unrezolved problems, future development perspectives.
-9. References to used materials and technologies (including short description of each resource).
+# Description of architecturally significant interfaces and interaction protocols.
+# Description of system installation and configuration.
+# User manual - how to use the system, user interface interaction description.
+# Conclusion - resolved/unrezolved problems, future development perspectives.
+# References to used materials and technologies (including short description of each resource).
 
 All materials (source code, configuration files, documentation, and presentation) should be uploaded in the projects repo in GitHub at least one day before the exam.
 
