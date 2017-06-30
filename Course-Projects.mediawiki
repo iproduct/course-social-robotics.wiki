@@ -23,5 +23,18 @@ Their goals of the course projects are:
 
 * The projects are using free and open source Apache License, Version 2.0 ([http://www.apache.org/licenses/LICENSE-2.0]). The project's documentation is developed under one of open content/documentation licenses ([http://opendefinition.org/licenses/]) - e.g. CC-BY-SA. They should be accompanied by two types of documentation (to be elaborated further) - full technical documentation (Developer guide) and user documentation (User guide), as well as short (up to 15 min) presentation of the project to be demonstrated during the examination session.
 
+=== Project Documentation Structure Example ===
+# Title page with names and faculty numbers of authors, university and course name, date, etc.
+# Description of functional and non-functional project requirements (e.g. as Use Cases or User Stories).
+# Description of used technologies, hardware component, and software libraries with references to sources, including PEAS (Performance measure, Environment, Actuators, Sensors) description.
+# Description of non-trivial aspects of architecture and implementation of the system, as well as inter-component interaction in order to fulfill the specified system requirements.
+5. Description of architecturally significant interfaces and interaction protocols.
+6. Description of system installation and configuration.
+7. User manual - how to use the system, user interface interaction description.
+8. Conclusion - resolved/unrezolved problems, future development perspectives.
+9. References to used materials and technologies (including short description of each resource).
+
+All materials (source code, configuration files, documentation, and presentation) should be uploaded in the projects repo in GitHub at least one day before the exam.
+
 
 
