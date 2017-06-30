@@ -35,7 +35,7 @@ Their goals of the course projects are:
 # References to used materials and technologies (including short description of each resource).
 
 
-All materials (source code, configuration files, documentation, and presentation) should be uploaded in the projects repo in GitHub at least one day before the exam.
+''All materials (source code, configuration files, documentation, and presentation) should be uploaded in the projects repo in GitHub at least one day before the exam.''
 
 
 
