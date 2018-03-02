@@ -3,9 +3,7 @@
 '''Instructor: Trayan Iliev'''<br>
 '''E-mail: t_iliev@ fmi.uni-sofia.bg'''
 
-IMPORTANT:  [https://docs.google.com/spreadsheets/d/1VqxAcpEkXvV3qsEN5i69iFPK-mbs28HtWs43pA-UPqo/edit?usp=sharing '''Test Results 2017'''].
-
-IMPORTANT: All course participants should register with valid e-mail in [https://docs.google.com/spreadsheets/d/19GeIC_-UUHFlbn7di4me5CumnQSnHS4oRYYKDVgCBnk/edit?usp=sharing Shared document in GoogleDocs].
+IMPORTANT: All course participants should register with valid e-mail in [https://docs.google.com/spreadsheets/d/1XIdoBzX5RBRTUKuSwRW8VZGl0qlOA1ygRxwT99Fd3_Q/edit?usp=sharing Shared document in GoogleDocs].
 
 === Course Program ===
 
