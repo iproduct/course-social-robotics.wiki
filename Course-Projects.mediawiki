@@ -1,6 +1,6 @@
 == Course  Projects ==
 
-The course projects could be individual or group ones with groups of 1 to 4 participants. Projects' and participants details should be specified in [https://docs.google.com/spreadsheets/d/1FM-hlgYOPj50laciKQcnWBMXYUdchyFjGwuaFAw80vM/edit?usp=sharing Shared document in GoogleDocs].
+The course projects could be individual or group ones with groups of 1 to 4 participants.
 
 === Goals ===
 
