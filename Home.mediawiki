@@ -3,8 +3,6 @@
 '''Instructor: Trayan Iliev'''<br>
 '''E-mail: t_iliev@ fmi.uni-sofia.bg'''
 
-IMPORTANT: All course participants should register with valid e-mail in [https://docs.google.com/spreadsheets/d/1XIdoBzX5RBRTUKuSwRW8VZGl0qlOA1ygRxwT99Fd3_Q/edit?usp=sharing Shared document in GoogleDocs].
-
 === Course Program ===
 
 '''[http://iproduct.org/wp-content/uploads/2017/02/Course_MSSR_2017.pdf Multi-Agent Systems & Social Robotics Course Program [.PDF]]'''
