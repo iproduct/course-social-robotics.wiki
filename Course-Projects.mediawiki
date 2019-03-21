@@ -1,6 +1,6 @@
 == Course  Projects ==
 
-The course projects could be individual or group ones with groups of 1 to 4 participants. All projects proposals (Assignment 1) should be discussed with the instructor not later than 03 April 2019, uploaded in '''docs''' folder of GitHub repository for the project, and GitHub repositories should be registered in the following spreadsheet:
+The course projects can be individual or group, with groups of 1 to 4 participants. All projects proposals (Assignment 1) should be discussed with the instructor not later than 03 April 2019, uploaded in '''docs''' folder of GitHub repository for the project, and GitHub repositories should be registered in the following spreadsheet:
 [https://docs.google.com/spreadsheets/d/1I0f1po6CNJBz7SW4mM3qg_Ov3i8QygGzjR6SBwiaLas/edit?usp=sharing Spreadsheet for proposing course project using pseudonym]
 
 
