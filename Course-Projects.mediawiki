@@ -18,9 +18,17 @@ Their goals of the course projects are:
 
 *Projects could be individual or group (1-4 participants). The topic and scope of the projects are freely proposed by participants, and after discussion are approved by the instructor before starting the project.
 
-* Brief proposal (2-3 pages) should be presented for each project including the description of the robots/agents/devices that will be developed/programmed as part of the project. The proposal should include a description of the idea and description of the agent system to be developed in the following formats:
+* Brief proposal (2-4 pages) should be presented for each project including the description of the robots/agents/devices that will be developed/programmed as part of the project. The proposal should include a description of the idea and description of the agent system to be developed in the following formats:
 ** CASE (Context-Actuators-Sensors-Environment) = externally observable agent(s) and environment characteristics as as presented in [http://aima.eecs.berkeley.edu/slides-pdf/chapter02.pdf AIMA book - chapter 2 PPT slides];
-** PAGE (Perceptions-Actions-Goal-Environment) + internal agent representations (including robot architecture & environment characteristics, as described in [http://www.cs.berkeley.edu/~russell/aima1e/chapter02.pdf AIMA book - chapter 2].
+** PAGE (Perceptions-Actions-Goal-Environment) + internal agent representations (including robot architecture & environment characteristics, as described in [http://www.cs.berkeley.edu/~russell/aima1e/chapter02.pdf AIMA book - chapter 2]. The proposal should have following structure:
+
+**# Title page - project name and participants
+**# Short description of project idea - 1-2 paragraphs + user roles (types of users)
+**# Functional requirements for the system - a list of ''user stories'' or brief ''use cases'' for each type of user
+**# Externally observable characteristics of the ''agents'' and the ''environment'', following CASE (Context-Actuators-Sensors-Environment) / PAGE (Perceptions, Actions, Goals, Environment). Includes description of agents sensors, actuators and environment classification according to scheme provided in Chapter 2 od AIMA book.
+**# Description of user interfaces allowing interaction with the system - UI can be mobila (e.g. Angular/React/Native), embedded (e.g. Java Swing/FX, Python GUI), voice (e.g. Google Cloud Speech-to-Text and Text-to-Speech), or gesture recognition based, as well as a combination.
+**# Description of the technologies to be used to implement the project
+**# Resources - links + description for each resource.
 
 * The projects should be demonstrated during the last course lesson, and could be further enhanced before the examination date.
 
