@@ -22,6 +22,12 @@ Their goals of the course projects are:
 ** CASE (Context-Actuators-Sensors-Environment) = externally observable agent(s) and environment characteristics as as presented in [http://aima.eecs.berkeley.edu/slides-pdf/chapter02.pdf AIMA book - chapter 2 PPT slides];
 ** PAGE (Perceptions-Actions-Goal-Environment) + internal agent representations (including robot architecture & environment characteristics, as described in [http://www.cs.berkeley.edu/~russell/aima1e/chapter02.pdf AIMA book - chapter 2]. 
 
+* The projects should be demonstrated during the last course lesson, and could be further enhanced before the examination date.
+
+* The projects are using free and open source Apache License, Version 2.0 ([http://www.apache.org/licenses/LICENSE-2.0]). The project's documentation is developed under one of open content/documentation licenses ([http://opendefinition.org/licenses/]) - e.g. CC-BY-SA. They should be accompanied by two types of documentation (to be elaborated further) - full technical documentation (Developer guide) and user documentation (User guide), as well as short (up to 15 min) presentation of the project to be demonstrated during the examination session.
+
+=== Project Proposal (Assignment 1) Structure ===
+
 The '''Project Proposal (Assignment 1)''' should have following structure:
 
 # Title page - project name and participants
@@ -32,9 +38,6 @@ The '''Project Proposal (Assignment 1)''' should have following structure:
 # Description of the technologies to be used to implement the project
 # Resources - links + description for each resource.
 
-* The projects should be demonstrated during the last course lesson, and could be further enhanced before the examination date.
-
-* The projects are using free and open source Apache License, Version 2.0 ([http://www.apache.org/licenses/LICENSE-2.0]). The project's documentation is developed under one of open content/documentation licenses ([http://opendefinition.org/licenses/]) - e.g. CC-BY-SA. They should be accompanied by two types of documentation (to be elaborated further) - full technical documentation (Developer guide) and user documentation (User guide), as well as short (up to 15 min) presentation of the project to be demonstrated during the examination session.
 
 === Project Documentation Structure Example ===
 # Title page with names and faculty numbers of authors, university and course name, date, etc.
