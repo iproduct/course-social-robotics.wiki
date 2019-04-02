@@ -26,7 +26,7 @@ Their goals of the course projects are:
 
 * The projects are using free and open source Apache License, Version 2.0 ([http://www.apache.org/licenses/LICENSE-2.0]). The project's documentation is developed under one of open content/documentation licenses ([http://opendefinition.org/licenses/]) - e.g. CC-BY-SA. They should be accompanied by two types of documentation (to be elaborated further) - full technical documentation (Developer guide) and user documentation (User guide), as well as short (up to 15 min) presentation of the project to be demonstrated during the examination session.
 
-=== Project Proposal (Assignment 1) Structure ===
+=== Assignment 1: Project Proposal Structure ===
 
 The '''Project Proposal (Assignment 1)''' should have following structure:
 
