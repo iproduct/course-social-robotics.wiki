@@ -37,7 +37,7 @@
 * [http://playground.arduino.cc/Bulgarian/Kombinirane Ардуино примерни схеми и програми]
 |-
 |6
-|Интернет на нещата (IoT) - практически проекти с ESP 8266 WiFi  SOC (System-On-Chip) модули с интегриран TCP/IP стек от протоколи. IoT архитектури и протоколи за комуникация (MQTT, CoAP, AMQP) и конфигуриране на устройства (OMA-DM, LWM2M). 
+|Интернет на нещата (IoT) - практически проекти с ESP 8266 / ESP 32 WiFi SOC (System-On-Chip) модули с интегриран TCP/IP стек от протоколи. IoT архитектури и протоколи за комуникация (UDP, MQTT, CoAP, AMQP). Reactive programming and real-time event streaming with Spring Reactor (WebFlux).
 |* [http://iproduct.org/wp-content/uploads/2019/04/Reactive-IoT-with-Spring-5.pdf Reactive Robotics & IoT [Slides in PDF,EN]]
 *[https://www.slideshare.net/Trayan_Iliev/reactive-robotics-iot2017 Reactive Robotics & IoT - Introduction [SlideShare,EN]]
 |-
