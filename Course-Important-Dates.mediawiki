@@ -2,4 +2,4 @@
 
 # '''Test - 05 June 2019 (Wed)''' starting at: '''9.15 AM, room 122'''. Successful completion of the test exam is necessary precondition for project presentation. (50% of the final grade)
 
-# '''Final Exam''' (Project + Documentation + Presentation - .PPT) - '''<to be announced>''' starting at: '''9.00 AM, room 122'''. (50% of the final grade)
+# '''Final Exam''' (Project + Documentation + Presentation - .PPT) - '''[to be announced]''' starting at: '''9.00 AM, room 122'''. (50% of the final grade)
