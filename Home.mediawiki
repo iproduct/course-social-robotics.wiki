@@ -5,7 +5,7 @@
 
 === Course Program ===
 
-'''[https://github.com/iproduct/course-social-robotics/blob/master/docs/UchebnaPrograma_Ri-let_PRST.pdf Practical Robotics and Smart Things Course Program [.PDF]]'''
+'''[https://github.com/iproduct/course-social-robotics/blob/master/docs/PrRobotikaUN-19.pdf Practical Robotics and Smart Things Course Program [.PDF]]'''
 
 === Introduction ===
 
