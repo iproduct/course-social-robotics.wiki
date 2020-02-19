@@ -13,11 +13,13 @@
 |
 * [http://sourceforge.net/p/lejos/wiki/Home/ LeJOS – Java for Lego® Mindstorms® EV3 Wiki]
 * [https://github.com/iproduct/course-social-robotics IPT LeJaRo Demos - Motor and Audio Demos]
+
 |-
 |2
 |Въведение в областта на „Интернет на нещата“ (Internet of Things – IoT), обслужващата и социална роботика (service and social robotics), умни домове (smart homes), автономни транспортни средства (autonomous vehicles), интелигентни материи (smart fabrics & wearable electronics). Интелигентни агенти. Отличителни характеристики на интелигентните агенти. Видове интелигентни агенти. Интелигентни агенти с хардуерна архитектура – роботика. Колаборативна и социална роботика. Платформи за изграждане на малки роботи и IoT устройства– запознаване с Raspberry Pi 2, Lego® Mindstorms EV3 и Arduino. Перспективи. 
 |* [https://www.slideshare.net/Trayan_Iliev/iptpi-and-le-jar-meet-the-real-world-iliev2015 Hackathon: IPTPI and LeJaRo Meet The Real World [SlideShare,EN]]
 * [http://iproduct.org/wp-content/uploads/2017/02/MASSR_Lecture_02.pdf Presentation 2: Intelligent Agents & Multi-Agent Systems (MAS) [BG]]
+
 |-
 |3
 |Хардуерна и софтуерна платформа с отворен код  Arduino – хардуер, сензори и актуатори, комуникационни протоколи, езици за програмиране, среди за разработка Arduino IDE (C++). Разработка и отстраняване на грешки в Ардуино приложения. Практическа схемотехника с Ардуино.
@@ -27,6 +29,7 @@
 * [http://www.robotev.com/downloads/download.php?f=zapoznanstvo_s_arduino_v2.pdf Запознанство с Ардуино]
 * [http://www.robotev.com/downloads/download.php?f=arduino_knijka_za_programirane_v1.pdf Ардуино книжка за програмиране]
 * [http://playground.arduino.cc/Bulgarian/Kombinirane Ардуино примерни схеми и програми]
+
 |-
 |4
 |Рационални агенти – AIMA (Artificial Intelligence: Modern Approach) агенти. Структура на рационални агенти. Агенти базирани на таблица. Агенти с прости рефлекси. Агенти с вътрешно състояние. Агенти базирани на цели. Агенти базирани на полезност. Агентни среди – видове и свойства. Програмна реализация на агенти и агентни среди. Примери. 
@@ -36,6 +39,7 @@
 * [http://iproduct.org/wp-content/uploads/2015/03/MASSR_1.pdf Intelligent Agents - presentation by Trayan Iliev, IPT, 2015 (.PDF, in Bulgarian).]
 * [http://iproduct.org/wp-content/uploads/2015/06/Iliev-IPT-Agents.pdf Intelligent Agents - Distinctive Features and Applications by Trayan Iliev (unpublished paper, .PDF, full version), &copy; IPT – Intellectual Products & Technologies, 2006.]
 * [http://iproduct.org/wp-content/uploads/2015/06/Intelligent-Agents-Approach_Iliev_bg.pdf Подход на интелигентните агенти при моделиране на знания и системи (.PDF, in Bulgarian, short version)]
+
 |-
 |5
 |Интернет на нещата (IoT). Многослойна референтна архитектура  на IoT. Практически проекти с ESP 8266 / ESP 32 WiFi SOC (System-On-Chip) модули с интегриран TCP/IP стек от протоколи. IoT архитектури и протоколи за комуникация (UDP, HTTP, MQTT, CoAP, AMQP). HTTP, UDP и МQTT клиенти и сървъри - практически проекти. Агрегация и обработка на потоци от събития. Ламбда архитектура. Реактивно програмиране и обработка на събития в реално време със Spring Reactor (WebFlux).
@@ -43,6 +47,7 @@
 *[https://www.slideshare.net/Trayan_Iliev/reactive-robotics-iot2017 Reactive Robotics & IoT - Introduction [SlideShare,EN]]
 * [https://github.com/iproduct/course-social-robotics/blob/master/docs/Reactive%20Java%20and%20IoT%202019.pdf Reactive Java and IoT]
 *[https://github.com/iproduct/course-social-robotics/blob/master/docs/IoT%20and%20Fog%20Computing%20-%20Iliev%202019.pdf IoT and Fog Computing]
+
 |-
 |6
 |Програмиране на Raspberry Pi 2/3 роботи и IoT устройства с използване на Java библиотеката Pi4J. Управление на сензори и актуатори през GPIO  интерфейс – основни протоколи за комуникация: Serial, I2C, SPI.
@@ -58,21 +63,29 @@
 * [http://elinux.org/RPi_Serial_Connection RPi Serial]
 * [http://elinux.org/RPi_SPI RPi SPI]
 * [http://en.wikibooks.org/wiki/Serial_Programming Serial Programming (incl. Java)]
+
 |-
 |7
+|3D моделиране и 3D принтиране. CAD системи. Моделиране и принтиране на части за роботи.
+|
+
+|-
+|8
 |Взаимодействие и кооперация между хора и интелигентни агенти с хардуерна архитектура (роботи). Проектиране и реализация на графични интерфейси за вградени устройства и роботи с Java Swing / Java FX  на ARM Linux платформа.
 |* [http://iproduct.org/wp-content/uploads/2017/05/Embedded_UI_Swing.pdf Presentation: GUI Development with Java Swing [BG]]
 * [https://github.com/iproduct/course-social-robotics/tree/master/iptpi-demo Project: IPTPI Demo] - see: [https://github.com/iproduct/course-social-robotics/blob/master/iptpi-demo/src/main/java/org/iproduct/iptpi/demo/view/RobotView.java RobotView.java]
+
 |-
-|8
+|9
 |Разработка на уеб интерфейси за управление на IoT устройства с JavaScript библиотеките Angular 2, TypeScript, Material Design. Angular CLI. Ionic 2 платформа за разработка на native мобилни приложения с Angular  2 и TypeScript.
 |* [http://iproduct.org/wp-content/uploads/2017/04/Angular2_TypeScript_Iliev_2016_02.pdf Presentation 1: Introduction to Single Page Applications (SPA) Development Using Angular and TypeScript]
 * [http://iproduct.org/wp-content/uploads/2017/04/Angular2_TypeScript_Iliev_2016_03.pdf Presentation 2: Angular Components – Displaying Data, Handling User Input, Forms and Validation. Services and DI]
 * [http://iproduct.org/wp-content/uploads/2017/04/Angular2_TypeScript_Iliev_2016_05.pdf Presentation 3: Routing and Navigation in Angular Single Page Apps]
 * [https://github.com/iproduct/course-social-robotics/tree/master/ng-cocktail-machine Project: ng-cocktail-machine]
 * [https://github.com/iproduct/course-social-robotics/tree/master/iptpi-demo Project: IPTPI Demo] - see: [https://github.com/iproduct/course-social-robotics/tree/master/iptpi-demo/src/main/webapp webapp] folder
+
 |-
-|9
+|10
 |Akka toolkit  за разработка на масивно конкурентни, разпределени и устойчиви към грешки събитийно-ориентирани актьор (аctor) системи – референции, състояние, поведение, наследници, супервайзинг стратегия, прекъсване. Наблюдение и контрол – стратегии One-For-One Strategy и All-For-One. Делегиране на задачи на наследници. Референции, пътища и адреси на актьори. Селекция по път. Обработка на изключения  и грешки. Жизнен цикъл на актьор  – DeathWatch. Изпращане и получаване на съобщения – tell, ask, forward. Спиране на актьори. Динамично добавяне/замяна на поведения на актьори – become and unbecome (шаблон State). Актьори със stash. Типизирани актьори. Проектиране за надеждност. Диспечери на съобщения.  Mailboxes – типове конфигурация и приоритети. Маршрутизация на съобщения и  стратегии за маршрутизация. Реализация на машини на  състояние (крайни автомати) с помощта на актьори. Реализация на Subsumption Architecture с Akka.
 |* [https://www.slideshare.net/gene7299/akka-actor-presentation Presentation 1: Akka Actor presentation]
 * [https://www.slideshare.net/jboner/introducing-akka Presentation 2: Introducing Akka]
@@ -80,14 +93,14 @@
 * [https://github.com/iproduct/course-social-robotics/tree/master/akka-remote-actors Project: akka-remote-actors]
 
 |-
-|10
+|11
 |Компютърно зрение и разпознаване на обекти - запознаване с библиотеката OpenCV.
 |* [https://www.raspberrypi.org/learning/getting-started-with-picamera Getting started with picamera]
 * [https://www.slideshare.net/luigidr/introduction-to-opencv-54158166 Presentation: Introduction to OpenCV 3.x (with Java)]
 *[https://media.readthedocs.org/pdf/opencv-java-tutorials/latest/opencv-java-tutorials.pdf OpenCV Java Tutorials Documentation]
 
 |-
-|11
+|12
 |Планиране на действия и манипулиране на обекти - декомпозиция на проблема и алгоритми за планиране и извод. Представяне на състоянията целите и действията. Търсене на път в пространство на състоянията - forward и backward chaining. Евристично търсене. Граф на планиране (planning graph). Използване на съждителна логика. STRIPS (Stanford Research Institute Problem Solver) планиране. Практическа реализация на езика Java.
 |* [http://iproduct.org/wp-content/uploads/2017/02/MASSR_Lecture_02.pdf Presentation 1: Intelligent Agents & Multi-Agent Systems (MAS) [BG]]
 * [https://www.dis.uniroma1.it/~degiacom/didattica/dottorato-stavros-vassos/AI&Games-Lecture1-part1.pdf Presentation 2 - Part 1: Introduction to AI STRIPS Planning - Reactive Behaviors]
@@ -100,17 +113,17 @@
 * [http://aispace.org/planning STRIPS Planning Demo Applet]
 
 |-
-|12
+|13
 |Самообучение и адаптивно поведение при интелигентни агенти. Проектиране на самообучаващи се системи. Индуктивно логическо самообучение - представяне на хипотези, научаването на понятие като търсене в пространство на хипотезите, пространство на версиите (version space), inductive bias. Използване на дърво на решенията (decision tree). Използване на невронни мрежи (neural networks).
 | -
 
 |-
-|13
+|14
 |FIPA стандарти на за изграждане на многоагентни системи. Belief–Desire–Intention (BDI) модел на човешките практически разсъждения и езици за комуникация между интелигентни агенти (Agent Communication Languages – ACLs). Представяне на знания с помощта на онтологии и W3C стандарти за изграждане на Семантична Мрежа (Semantic Web): Resource Description Framework (RDF) и Web Ontology Language (OWL). Практическа реализация на онтология с Protege. Достъп до онтологията с Java - Apache Jena Ontology API.
 | -
 
 |-
-|14
+|15
 |Финален тест и обсъждане на курсовите проекти. Допълнителни въпроси. Перспективи пред IoT и социалната роботика.
 |
 
