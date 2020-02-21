@@ -5,9 +5,9 @@ The course projects can be individual or group, with groups of 1 to 4 participan
 '''[https://docs.google.com/spreadsheets/d/1zudmeavIQmFMY5eNX8HDhe3rsXIej0tua-NADBt8L-c/edit?usp=sharing Spreadsheet for proposing course project using pseudonym]'''
 
 === Sample Project Topics ===
-* Robot Vision and Image Recognition - OpenCV, Scikit, TensorFlow, Keras
-* Robot Speech and Speech Recognition - Voice Interfaces - Google Cloud Speech API & Speech-to-Text API, Alexa Speech-to-text engine, Amazon Lex, open source alternatives: Festival Speech Synthesis, eSpeak, SpeechLab, Deepspeech, Kaldi, Leon
-* Robot Operating System (ROS) - Standard Message Definitions for Robots, Robot Geometry Library, Robot Description Language, Preemptable Remote Procedure Calls, Diagnostics, Pose Estimation, Localization, Mapping, Navigation
+* '''Robot Vision and Image Recognition''' - OpenCV, Scikit, TensorFlow, Keras
+* '''Robot Speech and Speech Recognition''' - Voice Interfaces - Google Cloud Speech API & Speech-to-Text API, Alexa Speech-to-text engine, Amazon Lex, open source alternatives: Festival Speech Synthesis, eSpeak, SpeechLab, Deepspeech, Kaldi, Leon
+* '''Robot Operating System (ROS)''' - Standard Message Definitions for Robots, Robot Geometry Library, Robot Description Language, Preemptable Remote Procedure Calls, Diagnostics, Pose Estimation, Localization, Mapping, Navigation
 
 === Goals ===
 
