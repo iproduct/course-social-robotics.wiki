@@ -1,10 +1,13 @@
 == Course  Projects ==
 
-The course projects can be individual or group, with groups of 1 to 4 participants. All project proposals (Assignment 1) should be discussed with the instructor not later than 03 April 2019, uploaded in '''docs''' folder of GitHub repository for the project, and GitHub repositories should be registered in the following spreadsheet:
+The course projects can be individual or group, with groups of 1 to 4 participants. All project proposals (Assignment 1) should be discussed with the instructor not later than 11 March 2020, uploaded in '''docs''' folder of GitHub repository for the project, and GitHub repositories should be registered in the following spreadsheet:
 
 '''[https://docs.google.com/spreadsheets/d/1zudmeavIQmFMY5eNX8HDhe3rsXIej0tua-NADBt8L-c/edit?usp=sharing Spreadsheet for proposing course project using pseudonym]'''
 
 === Sample Project Topics ===
+* Robot Vision and Image Recognition - OpenCV, Scikit, TensorFlow, Keras
+* Robot Speech and Speech Recognition - Voice Interfaces - Google Cloud Speech API & Speech-to-Text API, Alexa Speech-to-text engine, Amazon Lex, open source alternatives: Festival Speech Synthesis, eSpeak, SpeechLab, Deepspeech, Kaldi, Leon
+* Robot Operating System (ROS) - Standard Message Definitions for Robots, Robot Geometry Library, Robot Description Language, Preemptable Remote Procedure Calls, Diagnostics, Pose Estimation, Localization, Mapping, Navigation
 
 === Goals ===
 
