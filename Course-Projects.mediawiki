@@ -10,7 +10,7 @@ The course projects can be individual or group, with groups of 1 to 4 participan
 * '''Robot Operating System (ROS)''' - Standard Message Definitions for Robots, Robot Geometry Library, Robot Description Language, Preemptable Remote Procedure Calls, Diagnostics, Pose Estimation, Localization, Mapping, Navigation
 * '''3D Modeling and Printing in Robotics''' - CAD programs and 3D printing software, file formats and convertors, free part libraries and projects
 * '''3D Scannining, Depth Cameras, Simultaneous Localization and Mapping (SLAM)'''
-* '''Robot Planning and Decomposition''' - Stanford Research Institute Problem Solver (STRIPS) and other methods
+* '''Robot Planning and Tasks Decomposition''' - Stanford Research Institute Problem Solver (STRIPS) and other methods
 * '''Reactive Robotics''' - realtime reactive robot behavior architectures - Subsumption Architecture, etc.
 
 === Goals ===
