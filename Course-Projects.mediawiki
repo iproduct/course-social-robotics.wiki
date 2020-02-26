@@ -3,6 +3,13 @@
 The course projects can be individual or group, with groups of 1 to 4 participants. All project proposals (Assignment 1) should be discussed with the instructor not later than 11 March 2020, uploaded in '''docs''' folder of GitHub repository for the project, and GitHub repositories should be registered in the following spreadsheet:
 
 '''[https://docs.google.com/spreadsheets/d/1zudmeavIQmFMY5eNX8HDhe3rsXIej0tua-NADBt8L-c/edit?usp=sharing Spreadsheet for proposing course project using pseudonym]'''
+# [https://docs.google.com/document/d/1kyuW5Yd6I43N44dakUqOBM7CscWOdyykmqhEjS3kkHo/edit?usp=sharing Project Evaluation Criteria as .DOCX document in Google Docs (read only)]
+
+# [https://docs.google.com/document/d/1OLeRw-ekEQRPHTLmcrt6Ikp_dmJ8aHbP4Tu0-wfAXjo/edit?usp=sharing Project Summary - example template] - necessary to be discussed face-to-face with instructor during classes.
+
+# [https://docs.google.com/spreadsheets/d/1SFWSJgLiObzUXJ1dcQaQl0htLkoHSqg9Hge1JruMyhM/edit?usp=sharing Spreadsheet for proposing course project using pseudonym]
+
+'''IMPORTANT''': All course participants should prepare project proposal, structured according to provided template, and discuss it with the instructor not later then 3 April 2019. The approved project proposal should be added '''docs''' folder of the project repository (GitHub, Bitbucket, etc.), and the link to repository should be added in the following Google Docs table: [https://docs.google.com/spreadsheets/d/1D9ndL9e8IlFYk6QVJkXUxyNPx9U5629ZtJJTize0Hfs/edit?usp=sharing Spreadsheet for proposing course project using pseudonym]
 
 === Sample Project Topics ===
 * '''Robot Vision and Image Recognition''' - OpenCV, Scikit, TensorFlow, Keras
