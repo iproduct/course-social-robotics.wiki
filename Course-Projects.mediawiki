@@ -11,7 +11,12 @@ The course projects can be individual or group, with groups of 1 to 4 participan
 * '''3D Modeling and Printing in Robotics''' - CAD programs and 3D printing software, file formats and convertors, free part libraries and projects
 * '''3D Scannining, Depth Cameras, Simultaneous Localization and Mapping (SLAM)'''
 * '''Robot Planning and Tasks Decomposition''' - Stanford Research Institute Problem Solver (STRIPS) and other methods
-* '''Reactive Robotics''' - realtime reactive robot behavior architectures - Subsumption Architecture, etc.
+* '''Reactive Robotics''' - realtime reactive robot behavior architectures - Subsumption Architecture, etc., Fog robotics [https://en.wikipedia.org/wiki/Fog_robotics]
+* '''IoT Technologies, Architectures and Protocols: Cloud, Edge, Fog and Mist Computing''' - IoT architectures and middleware: Eclipse ioT Platform, Eclipse Kura, etc., IoT protocols and their practical application: CoAP, MQTT, AMQP, LWM2M, Bluetooth 5 / BLE, Zigbee, etc., ad hoc networks and dynamic message routing, indoor localization, IoT devices provisioning and onboarding, Fog computing - architectures and standards - [https://www.iiconsortium.org/pdf/OpenFog_Reference_Architecture_2_09_17.pdf OpenFog Reference Architecture for Fog Computing], etc.
+* '''Smart Home''' - home automation, intelligent assistants (Alexa, Google Assistant, Cortana), intelligent appliances (vacuum cleaners, refrigerators, coffee machines, lighting, heating, ventilation, and air conditioning - HVAC, green walls and winter gardens/greenhouses), smart home infrastructure projects and standards: Eclipse Smart Home [https://www.eclipse.org/smarthome/], etc.
+* '''Smart Cars''' - smart car technologies, intelligent assistants (Alexa, Google Assistant, Cortana, etc.), car navigation systems, intelligent transport infrastructure, low level standards and protocols - Controller Area Network (CAN bus), receiving vehicle information in real-time, intelligent car appliances and enhancements, self driving cars - perspectives.
+* '''Wearable Computing''' - technologies and applications: Healthcare and Medical, Fitness and Wellness, Infotainment, Military, Industrial, Smart Cloths and Accessoaries - [https://en.wikipedia.org/wiki/Wearable_computer], [https://www.researchgate.net/publication/306322945_Wearable_Computing_and_its_Application], [https://www.interaction-design.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/wearable-computing], etc.
+
 
 === Goals ===
 
