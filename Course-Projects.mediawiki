@@ -53,7 +53,7 @@ The '''Project Proposal (Assignment 1)''' should have following structure:
 
 
 === Project Documentation Structure Example ===
-# Title page with names and faculty numbers of authors, university and course name, date, etc.
+# Title page with pseudonyms of authors, university and course name, date, etc.
 # Description of functional and non-functional project requirements (e.g. as Use Cases or User Stories).
 # Description of used technologies, hardware component, and software libraries with references to sources, including PEAS (Performance measure, Environment, Actuators, Sensors) description.
 # Description of non-trivial aspects of architecture and implementation of the system, as well as inter-component interaction in order to fulfill the specified system requirements.
