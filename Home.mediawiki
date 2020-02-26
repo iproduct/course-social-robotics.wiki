@@ -36,7 +36,7 @@
 |- 
 | to be announced
 
-|'''Final Exam - Course project presentation''' <br>(Project + Documentation + .PPT Presentation - 40% of the final grade).
+|'''Final Exam - Course project presentation''' <br>(Project + Documentation + .PPT Presentation - 45% of the final grade).
 |}
 
 === Course Program ===
