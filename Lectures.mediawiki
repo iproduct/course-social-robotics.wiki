@@ -36,7 +36,6 @@
 |* [http://www.cs.berkeley.edu/~russell/aima1e/chapter02.pdf Chapter 02: "Intelligent Agents" form "Artificial Intelligence: A Modern Approach" (AIMA) by Stuart Russell and Peter Norvig, 1-st ed.]
 * [http://www.cs.berkeley.edu/~russell/slides/chapter02.pdf Chapter 02 (AIMA, 1-st ed.): "Intelligent Agents" - Stuart Russell's (Berkeley) course slides in pdf format]
 * [http://aima.eecs.berkeley.edu/slides-pdf/chapter02.pdf Chapter 02 (AIMA, 3-rd ed.): "Intelligent Agents" - Stuart Russell's (Berkeley) course slides in pdf format]
-* [http://iproduct.org/wp-content/uploads/2015/03/MASSR_1.pdf Intelligent Agents - presentation by Trayan Iliev, IPT, 2015 (.PDF, in Bulgarian).]
 * [http://iproduct.org/wp-content/uploads/2015/06/Iliev-IPT-Agents.pdf Intelligent Agents - Distinctive Features and Applications by Trayan Iliev (unpublished paper, .PDF, full version), &copy; IPT – Intellectual Products & Technologies, 2006.]
 * [http://iproduct.org/wp-content/uploads/2015/06/Intelligent-Agents-Approach_Iliev_bg.pdf Подход на интелигентните агенти при моделиране на знания и системи (.PDF, in Bulgarian, short version)]
 
