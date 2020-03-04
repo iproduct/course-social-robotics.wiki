@@ -18,7 +18,7 @@
 |2
 |Въведение в областта на „Интернет на нещата“ (Internet of Things – IoT), обслужващата и социална роботика (service and social robotics), умни домове (smart homes), автономни транспортни средства (autonomous vehicles), интелигентни материи (smart fabrics & wearable electronics). Интелигентни агенти. Отличителни характеристики на интелигентните агенти. Видове интелигентни агенти. Интелигентни агенти с хардуерна архитектура – роботика. Колаборативна и социална роботика. Платформи за изграждане на малки роботи и IoT устройства– запознаване с Raspberry Pi 2, Lego® Mindstorms EV3 и Arduino. Перспективи. 
 |* [https://www.slideshare.net/Trayan_Iliev/iptpi-and-le-jar-meet-the-real-world-iliev2015 Hackathon: IPTPI and LeJaRo Meet The Real World [SlideShare,EN]]
-* [https://github.com/iproduct/course-social-robotics/blob/master/docs/Introduction_Robotics_IoT_2020.pdf Presentation 2: Robotics, IoT, Intelligent Agents & Multi-Agent Systems (MAS) [BG]]
+* [https://github.com/iproduct/course-social-robotics/blob/master/docs/Introduction_Robotics_IoT_2020.pdf Presentation: Robotics, IoT, Intelligent Agents & Multi-Agent Systems (MAS) [BG]]
 
 |-
 |3
