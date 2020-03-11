@@ -48,13 +48,11 @@ Their goals of the course projects are:
 The '''Project Proposal (Assignment 1)''' should have following structure:
 
 # Title page - project name and participants
-# Short description of project idea - 1-2 paragraphs + user roles (types of users)
-# Functional requirements for the system - a list of ''user stories'' or brief ''use cases'' for each type of user
-# Externally observable characteristics of the ''agents'' and the ''environment'', following CASE (Context-Actuators-Sensors-Environment) / PAGE (Perceptions, Actions, Goals, Environment). Includes description of agents sensors, actuators and environment classification according to scheme provided in Chapter 2 od AIMA book.
-# Description of user interfaces allowing interaction with the system - UI can be mobila (e.g. Angular/React/Native), embedded (e.g. Java Swing/FX, Python GUI), voice (e.g. Google Cloud Speech-to-Text and Text-to-Speech), or gesture recognition based, as well as a combination.
-# Description of the technologies to be used to implement the project
+# Description of the project - business needs and system features + user roles (types of users). Description of the technologies to be used to implement the project. Externally observable characteristics of the agents and the environment, following CASE (Context-Actuators-Sensors-Environment) / PAGE (Perceptions, Actions, Goals, Environment). Includes description of agents sensors, actuators and environment classification according to scheme provided in Chapter 2 of AIMA book. Other important top level concerns for the project.
+# Functional requirements for the system - a list of user stories or brief use cases for each type of user.
+# Front end (User Interface - UI) description - description of user interfaces allowing interaction with the system - UI can be mobila (e.g. Angular/React/Native), embedded (e.g. Java Swing/FX, Python GUI), voice (e.g. Google Cloud Speech-to-Text and Text-to-Speech), or gesture recognition based, as well as a combination. Main Views (for a Mobile/Web App).
+# Back-end Services / API Resources (REST/SSE/WebSocket) - description of the purpose, access protocols, HTTP methods and uri temples for each API endpoint / resource.
 # Resources - links + description for each resource.
-
 
 === Project Documentation Structure Example ===
 # Title page with pseudonyms of authors, university and course name, date, etc.
