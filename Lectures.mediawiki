@@ -43,6 +43,7 @@
 |5
 |Интернет на нещата (IoT). Многослойна референтна архитектура  на IoT. Практически проекти с ESP 8266 / ESP 32 WiFi SOC (System-On-Chip) модули с интегриран TCP/IP стек от протоколи. IoT архитектури и протоколи за комуникация (UDP, HTTP, MQTT, CoAP, AMQP). HTTP, UDP и МQTT клиенти и сървъри - практически проекти. Агрегация и обработка на потоци от събития. Ламбда архитектура. Реактивно програмиране и обработка на събития в реално време със Spring Reactor (WebFlux).
 |*[https://github.com/iproduct/course-social-robotics/blob/master/docs/IoT%20%26%20Fog%20Computing%20-%20Iliev%202020.pdf IoT and Fog Computing 2020]
+*[https://youtu.be/axsROcftvQc YouTube realtime IoT demo]
 
 |-
 |6
