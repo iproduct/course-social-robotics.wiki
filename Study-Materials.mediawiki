@@ -62,6 +62,7 @@ Brooks, R. A. (1986). A robust layered control system for a mobile robot. IEEE J
 ==== Electronics basics - soldering, equipment, components, principles ====
 # [https://www.physics-and-radio-electronics.com/ Basic Electronic Devices and Circuits]
 # [https://www.electronics-tutorials.ws/ Electgronics Tutorials and Laws (in depth)]
+# [https://www.eitkw.com/wp-content/uploads/2020/03/Arduino_Projects_Book.pdf Arduino Projects Book]
 # [https://learn.sparkfun.com/tutorials/how-to-solder-through-hole-soldering How to Solder: Through-Hole Soldering]
 # [https://learn.sparkfun.com/tutorials/analog-to-digital-conversion Analog to Digital Conversion]
 # [https://learn.sparkfun.com/tutorials/serial-communication Serial Communication]
