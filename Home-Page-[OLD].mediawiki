@@ -1,0 +1,98 @@
+== Practical Robotics & Smart Things ==
+
+'''Instructor: Trayan Iliev'''<br>
+'''E-mail: t_iliev@ fmi.uni-sofia.bg'''
+
+{| class="wikitable"
+|+ '''Important Dates:'''
+|-
+! Due Date
+! Deliverable
+|- 
+|11 March 2020 (Wed)
+
+|Assignment 1: Project Summary
+
+|- 
+| to be announced
+
+|Problem 1 - problem solving during class (5% of the final grade)
+
+|- 
+| to be announced
+
+|Homework 1 - solution demonstration (5% of the final grade)
+
+|- 
+|to be announced
+
+|Homework 2 - solution demonstration (5% of the final grade)
+
+|- 
+| to be announced
+
+|'''Written Exam (Test)''' - 40% of the final grade (test result >= 3.00 is necessary to go to Final Exam - project presentation)
+
+|- 
+| to be announced
+
+|'''Final Exam - Course project presentation''' <br>(Project + Documentation + .PPT Presentation - 45% of the final grade).
+|}
+
+=== Course Program ===
+
+'''[https://github.com/iproduct/course-social-robotics/blob/master/docs/PrRobotikaUN-19.pdf Practical Robotics and Smart Things Course Program [.PDF]]'''
+
+=== Introduction ===
+
+[[http://iproduct.org/wp-content/uploads/2015/03/IMG_0330-300x225.jpg]]
+
+'''Internet of Things (IoT)''' and '''Social Robotics''' are regarded by many as the next major technological challenge – a wave of change comparable in effect to emergence of Internet itself.
+
+'''IoT''' is emerging as fusion of several technological tendencies in their inter-dependence:
+* Internet of Things & Mobility 
+* Social Robotics
+* Big Data, Analytics and Cloud Computing
+* Web Services & SOA Infrastructure
+
+Course '''Multi-Agent Systems & Social Robotics''' presents some of the above tendencies highlighting the areas of ''intelligent actors / agents / appliances'' and ''social robotics''. 
+
+''Social robots'' are interacting and communicating with people and/or other physical agents by following ''social rules'' and ''behaviors'' in accordance with the ''social role'' played by the robot. The social robots should be physically embodied in order to be able to participate in social interactions. 
+
+[http://www.bbc.co.uk/news/uk-england-beds-bucks-herts-16261057 Kaspar [1] ] developed by University of Hertfordshire is an example of social robot. He helps to children with autism disease to learn social behaviors using interactive games.
+
+=== Main Objectives ===
+
+The main objectives of the course are:
+
+# Presentation of latest development and technologies in the areas of ''Multi-Agent Systems (MAS)'', ''Internet of Things (IoT)'' and ''Social Robotics'':
+## Three major robotics paradigms - ''deliberative'', ''behavioral'' and ''hybrid''
+## Representative robotic architectures - ''STRIPS'', ''Subsumption architecture'', ''AIMA agents'', ''INTERRAP''
+## Actor model for building resilient, concurrent, high-performance, extensible and distributed applications - ''Akka™'' framework
+## ''Belief–Desire–Intention (BDI)'' model of practical human-like reasoning - an event driven executable model of reactive and proactive behavior and Agent Communication Languages (ACLs)
+## Knowledge representation formats and W3C open standards - rules, frames, semantic nets, ''Resource Description Framework (RDF)'', ''Web Ontology Language (OWL)''
+## ''Internet of Things (IoT)'', ''Service Oriented Architecture (SOA)'' & ''Event-driven architecture (EDA)''
+# Practical demonstration of interactive control and remote supervision of small robots, providing first-hand experience in discussed technologies;
+# To facilitate stydy of available hardware and software platforms for implementation of small do-it-yourself (social) robots. 
+
+
+[[http://iproduct.org/wp-content/uploads/2015/03/IMG_0287-e1427144566814.jpg]]
+
+''Fig.1: LeJaRo - the ultimate Lego® Java™<sup>*</sup> Robot''
+
+=== Used Technologies ===
+Two main robotics hardware platforms will be used during the project:
+* [http://www.lego.com/da-dk/mindstorms/?domainredir=mindstorms.lego.com Lego® Mindstorms®]
+* [http://www.raspberrypi.org/raspberry-pi-2-on-sale/ Raspberry Pi™ 2/3]
+
+However the course participants are free to use other embedded platforms as well. Particularly recommended are following platforms:
+* [http://www.arduino.cc/ Arduino]
+* [http://www.hardkernel.com/main/main.php ODROID]
+
+Project web '''robot control application''' will be implemented using following technologies: HTML 5, CSS 3 & HTML 5 JavaScript APIs – Canvas, Drag-and-Drop, Audio, Video, Geolocation, Local & Session Storage, Web Sosket, REST & AJAX, jQuery, Bootstrap/jQuery Mobile, Angular JS, JAX-RS Java REST API/ Node.js REST services. 
+
+
+=== Resources ===
+# Byrne, P., Robot at Hertfordshire University aids autistic children (2011), BBC - [http://www.bbc.co.uk/news/uk-england-beds-bucks-herts-16261057]
+# IPT Social Robotics & Internet of Things (IoT) page - [http://iproduct.org/en/social-robotics-iot/]
+# Blockly JS library official website – [https://developers.google.com/blockly/]
